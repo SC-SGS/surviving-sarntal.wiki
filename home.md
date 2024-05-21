@@ -30,6 +30,8 @@ The following pages give an overview of the game itself and its functionalities.
 
 The following pages give more detailed insights about the underlying implementation of the game.
 
+[Project architecture](Project architecture)
+
 [Physics simulation](Physics)
 
 [Visualisation and rendering](Visualisation%20and%20rendering)
