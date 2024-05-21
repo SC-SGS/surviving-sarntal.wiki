@@ -1,5 +1,3 @@
-# Surviving Sarntal
-
 ## Project description
 
 This is the game "Surviving Sarntal" which was initially created by students from Uni Stuttgart, FAU und TUM in Ferienakademie 2023. The project is written in C++.
@@ -10,9 +8,9 @@ This wiki serves as documentation during the further development of the game and
 
 ## Getting started
 
-The following page explains how to start the game: [Installing and running the game](Installing and running the game)
+The following page explains how to start the game: [Installing and running the game](Installing%20and%20running%20the%20game)
 
-How to control the game is explained here: [Input and Controls](Input and Controls)
+How to control the game is explained here: [Input and Controls](Input%20and%20Controls)
 
 ## The game 'Surviving Sarntal'
 
