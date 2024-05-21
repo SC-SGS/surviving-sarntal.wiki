@@ -10,4 +10,4 @@ This wiki serves as documentation during the further development of the game and
 
 ## Aspects of the Wiki
 
-\[Implementation and Architecture Decisions(Implementation and Architecture Decisions)
+\[Implementation and Architecture Decisions\](Implementation and Architecture Decisions)
