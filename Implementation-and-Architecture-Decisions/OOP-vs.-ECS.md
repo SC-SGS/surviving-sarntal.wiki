@@ -1,4 +1,4 @@
-# Discussion about the basic architecture of our project, decision for OOP
+Discussion about the basic architecture of our project, decision for OOP.
 
 ## Context and Problem Statement
 
