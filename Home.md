@@ -8,4 +8,6 @@ A group of five students (Björn Aheimer, Felix Röhr, Daniel Six, Aleksis Vezen
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
-\[Link Title\](page-slug)
+## Aspects of the Wiki
+
+\[Implementation and Architecture Decisions(Implementation and Architecture Decisions)
