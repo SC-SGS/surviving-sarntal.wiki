@@ -1,5 +1,3 @@
-# Physics Engine
-
 ## Context
 
 Do we need separate classes for Hiker and Rock Physics Engine?
