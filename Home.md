@@ -10,8 +10,14 @@ This wiki serves as documentation during the further development of the game and
 
 ## Aspects of the Wiki
 
-[Elements of the game](Elements of the game)
+### The game
 
-[The Game logic](The Game logic)
+[Elements of the game](Elements%20of%20the%20game)
+
+[The Game logic](The%20Game%20logic)
+
+### Game development
 
 [Dev Ops](DevOps)
+
+[Implementation and Architecture Decisions](Implementation and Architecture Decisions)
