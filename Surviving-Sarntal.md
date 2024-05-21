@@ -1,10 +1,14 @@
 ## Project description
 
-This is the game "Surviving Sarntal" which was initially created by students from Uni Stuttgart, FAU und TUM in Ferienakademie 2023. The project is written in C++.
+This project builds up on the outcome of a project that took place in the Ferienakademie 2023 course "Let’s play! Simulated Physics for Games" organised by Prof. Hans-Joachim Bungartz and Prof. Miriam Schulte. The participants of the course created the "Surviving Sarntal" game, the starting point of this project.
+
+"Surviving Sarntal" is a single-player survival-based game where the player is a hiker who goes up a mountain while avoiding rock-fall. The game has fun visuals, including a very unique kill-bar. The player can choose between keyboard input and game-pad input to interact with the game. The code is written in C++.
 
 A group of five students (Björn Aheimer, Felix Röhr, Daniel Six, Aleksis Vezenkov and Anietta Weckauff) is currently working on the game as part of a bachelor's research project (BFP) at the University of Stuttgart.
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
+
+## Project details
 
 ## Getting started
 
@@ -25,6 +29,10 @@ The following pages give an overview of the game itself and its functionalities.
 The following pages give more detailed insights about the underlying implementation of the game.
 
 [Physics simulation](Physics)
+
+[Visualisation and rendering](Visualisation and rendering)
+
+[Further technical aspects](Technical aspects)
 
 ## Game development process
 
