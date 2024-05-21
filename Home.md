@@ -10,4 +10,8 @@ This wiki serves as documentation during the further development of the game and
 
 ## Aspects of the Wiki
 
-\[Implementation and Architecture Decisions\](Implementation and Architecture Decisions)
+[Elements of the game](Elements of the game)
+
+[The Game logic](The Game logic)
+
+[Dev Ops](DevOps)
