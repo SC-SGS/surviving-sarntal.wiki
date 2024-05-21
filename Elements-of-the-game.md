@@ -24,6 +24,8 @@ The items collected by the player are stored in an inventory.
 
 At the right end of the screen, new rocks are continuously created that fly through the air. When a player is hit by a rock, the health points decrease. The bigger the rock, the more health points the player loses.
 
+A detailed explanation of the rock physics can be found here: [Physics](Physics).
+
 ## Mountain
 
 During the game, the player has to climb over a mountain terrain.
