@@ -1,3 +1,5 @@
+# Surviving Sarntal
+
 ## Project description
 
 This project builds up on the outcome of a project that took place in the Ferienakademie 2023 course "Let’s play! Simulated Physics for Games" organised by Prof. Hans-Joachim Bungartz and Prof. Miriam Schulte. The participants of the course created the "Surviving Sarntal" game, the starting point of this project.
@@ -6,7 +8,7 @@ This project builds up on the outcome of a project that took place in the Ferien
 
 A group of five students (Björn Aheimer, Felix Röhr, Daniel Six, Aleksis Vezenkov and Anietta Weckauff) is currently working on the game as part of a bachelor's research project (BFP) at the University of Stuttgart.
 
-Further details about the project as well as a detailed description of the project goal can be found here: [Project details](Project details).
+Further details about the project as well as a detailed description of the project goal can be found here: [Project details](Project%20details).
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
