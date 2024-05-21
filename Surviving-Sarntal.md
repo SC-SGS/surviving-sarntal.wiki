@@ -6,9 +6,9 @@ This project builds up on the outcome of a project that took place in the Ferien
 
 A group of five students (Björn Aheimer, Felix Röhr, Daniel Six, Aleksis Vezenkov and Anietta Weckauff) is currently working on the game as part of a bachelor's research project (BFP) at the University of Stuttgart.
 
-This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
+Further details about the project as well as a detailed description of the project goal can be found here: [Project details](Project details).
 
-## Project details
+This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
 ## Getting started
 
@@ -30,9 +30,9 @@ The following pages give more detailed insights about the underlying implementat
 
 [Physics simulation](Physics)
 
-[Visualisation and rendering](Visualisation and rendering)
+[Visualisation and rendering](Visualisation%20and%20rendering)
 
-[Further technical aspects](Technical aspects)
+[Further technical aspects](Technical%20aspects)
 
 ## Game development process
 
