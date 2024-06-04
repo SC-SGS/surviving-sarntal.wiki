@@ -8,9 +8,9 @@ The player (a hiker) is controlled by the user of the game. The state of the pla
 
 The hiker has the following functionalities:
 
-* move to left/ right
-* jump and double jump within 1,5 seconds after the first jump
-* crouching
+* move to left/ right (MOVING state)
+* jump and double jump within 1,5 seconds after the first jump (IN_AIR state)
+* crouching (CROUCHING state)
 * collecting items, dropping items
 
 How to control the player is explained here: [Controls](Input%20and%20Controls).
@@ -50,3 +50,13 @@ The further the player progresses in the game without being killed, the higher t
 ## Coin score
 
 There is a coin score showing the amount of coins the player has collected. When the hiker picks up a coin, the coin score is increased.
+
+## Implementation details
+
+We introduced a base class "RenderedEntity" from which all the entity classes inherit that have to be rendered during the game execution. This class includes a position and detailed render information.
+
+We also decided to introduce a "Singleton" class.
+
+## World
+
+Our game includes a "World" class that contains instances of all entities.
