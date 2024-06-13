@@ -50,10 +50,6 @@ The Renderer draws elements in a specific order to ensure proper layering:
 2. Entities (hiker, rocks, monster, mountain)
 3. UI elements (inventory, health bar, score)
 
-### Example Code (Do Not Include Directly)
-
-To understand how these components work together, refer to the Renderer class implementation in the provided code. This includes the setup of the camera, rendering of entities, and handling of debug mode.
-
 ## Conclusion
 
 The Renderer is a vital part of the game's visual presentation, ensuring all elements are drawn correctly and efficiently. By
