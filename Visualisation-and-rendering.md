@@ -52,6 +52,4 @@ The Renderer draws elements in a specific order to ensure proper layering:
 
 ## Conclusion
 
-The Renderer is a vital part of the game's visual presentation, ensuring all elements are drawn correctly and efficiently. By
-
-managing the rendering process, the Renderer provides a seamless and visually appealing experience for the player as they navigate the mountain and evade falling rocks.
+The Renderer is a vital part of the game's visual presentation, ensuring all elements are drawn correctly and efficiently. By managing the rendering process, the Renderer provides a seamless and visually appealing experience for the player as they navigate the mountain and evade falling rocks.
