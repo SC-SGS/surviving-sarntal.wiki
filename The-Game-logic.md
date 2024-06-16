@@ -8,8 +8,14 @@ The aim of the game is to achieve the highest possible score by surviving as lon
 
 ## The game loop
 
+The game loop can be found in Game.cpp and runs as long as the window is open and the Hiker is still alive.
+
 The game loop is structured into three phases:
 
-1. handling and processing the input from the user
-2. adapting the game state and game entities based on the input (including physics calculations)
-3. rendering the game
+1. handling and processing the input from the player (handled in InputHandler.cpp) 
+2. processing the queued events -\> adapting the game state and game entities based on the player's input and in-game dynamics (handled in PhysicsEngine.cpp)
+3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp)
+
+As soon as the hiker gets killed (zero health points or falls behind the kill bar), an end screen is displayed.
+
+The player can leave the game by pressing the esc key.
