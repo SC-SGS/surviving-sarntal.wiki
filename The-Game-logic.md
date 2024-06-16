@@ -12,9 +12,9 @@ The game loop can be found in Game.cpp and runs as long as the window is open an
 
 The game loop is structured into three phases:
 
-1. handling and processing the input from the player (handled in InputHandler.cpp) 
+1. handling and processing the input from the player (handled in InputHandler.cpp)
 2. processing the queued events -\> adapting the game state and game entities based on the player's input and in-game dynamics (handled in PhysicsEngine.cpp)
-3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp)
+3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp) [(detailed information about the renderer)](Visualisation and rendering)
 
 As soon as the hiker gets killed (zero health points or falls behind the kill bar), an end screen is displayed.
 
