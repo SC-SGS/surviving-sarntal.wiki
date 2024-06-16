@@ -9,3 +9,7 @@ This page gives an overview of the theoretical foundations the physics simulatio
 ## Hiker-Rock interaction
 
 ## Rock-terrain interaction
+
+## Implementation Details
+
+How the physics are included in the game logic is further described here: [Physics Engine](The Game logic/Physics Engine)
