@@ -12,7 +12,7 @@ The game loop can be found in Game.cpp and runs as long as the window is open an
 
 The game loop is structured into three phases:
 
-1. handling and processing the input from the player (handled in InputHandler.cpp) [input](The Game logic/InputHandler)
+1. handling and processing the input from the player (handled in InputHandler.cpp) ([detailed information how the input is handled](The Game logic/InputHandler))
 2. processing the queued events -\> adapting the game state and game entities based on the player's input and in-game dynamics (handled in PhysicsEngine.cpp)
 3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp) [(detailed information about the renderer)](Visualisation%20and%20rendering)
 
