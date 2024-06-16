@@ -14,4 +14,6 @@ The following pictures shows the keyboard controls.
 
 The following picture shows how the game can be controlled via gamepad.
 
-![gamepad_scheme_final.png](uploads/318baafa0965718f85eb8e1836305188/gamepad_scheme_final.png)
+## ![gamepad_scheme_final.png](uploads/318baafa0965718f85eb8e1836305188/gamepad_scheme_final.png)Implementation details
+
+Further information on how the input is processed in the game logic can be found here: [Input Handler](The Game logic/InputHandler)
