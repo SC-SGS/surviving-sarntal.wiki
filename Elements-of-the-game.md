@@ -31,7 +31,7 @@ The items collected by the player are stored in an inventory. The player can swi
 
 ## Rocks
 
-At the right end of the screen, new rocks are continuously created that fly through the air. When a player is hit by a rock, the health points decrease. The bigger the rock, the more health points the player loses.
+At the right end of the screen, new rocks are continuously created that fly through the air. When a player is hit by a rock, the health points decrease.
 
 There are different rock spawning phases depending on how far the player has advanced.
 
@@ -51,12 +51,12 @@ The further the player progresses in the game without being killed, the higher t
 
 There is a coin score showing the amount of coins the player has collected. When the hiker picks up a coin, the coin score is increased.
 
+## World
+
+Our game includes a "World" class that contains instances of all entities.
+
 ## Implementation details
 
 We introduced a base class "RenderedEntity" from which all the entity classes inherit that have to be rendered during the game execution. This class includes a position and detailed render information.
 
-We also decided to introduce a "Singleton" class.
-
-## World
-
-Our game includes a "World" class that contains instances of all entities.
+We also decided to introduce a "Singleton" class. Elements such as the monster, the world and the mountain inherit from that singleton class, so that only one instance of the mentioned classes can be created.
