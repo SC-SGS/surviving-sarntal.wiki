@@ -16,7 +16,7 @@ This wiki serves as documentation during the further development of the game and
 
 The following page explains how to start the game: [Installing and running the game](Installing%20and%20running%20the%20game)
 
-How to control the game is explained here: [Input and Controls](Input%20and%20Controls)
+How to control the game is explained here: [Input and Controls](Controls)
 
 ## The game 'Surviving Sarntal'
 
@@ -30,7 +30,7 @@ The following pages give an overview of the game itself and its functionalities.
 
 The following pages give more detailed insights about the underlying implementation of the game.
 
-[Project architecture](Project architecture)
+[Project architecture](Project%20architecture)
 
 [Physics simulation](Physics)
 
