@@ -13,7 +13,7 @@ The hiker has the following functionalities:
 * crouching (CROUCHING state)
 * collecting items, dropping items
 
-How to control the player is explained here: [Controls](Input%20and%20Controls).
+How to control the player is explained here: [Controls](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Controls).
 
 ## Monster/ Killbar
 
