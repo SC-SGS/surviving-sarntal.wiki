@@ -24,4 +24,4 @@ After the device events have been gathered, they are mapped to Game events. Game
 * The value of the axis if needed
 * Whether the event is executed repeatedly at every time step or only once (e.g, move in x-Direction is executed repeatedly, switching the selected item slot is executed only once)
 
-Here, the input handler serves as an interface for the [event processor](?), since it provides a method that returns all game events that were triggered by the user.
+Here, the input handler serves as an interface for the [event processor](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/The%20Game%20logic/Physics%20Engine#event-processor), since it provides a method that returns all game events that were triggered by the user.
