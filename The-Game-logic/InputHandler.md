@@ -4,7 +4,7 @@ This page aims to describe the functionality of the input handler.
 
 ## Devices
 
-The input handler supports input from the keyboard as well as up to eight gamepads at the same time. The functionality of the individual inputs on the devices is described [here](Input%20and%20Controls).
+The input handler supports input from the keyboard as well as up to eight gamepads at the same time. The functionality of the individual inputs on the devices is described [here](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Controls).
 
 ## Device events
 
