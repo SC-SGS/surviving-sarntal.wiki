@@ -28,7 +28,7 @@ The following pages give an overview of the game itself and its functionalities:
 
 # Developer Guide
 
-The following sections are aimed at developers and people who want to find out about the implementation and architecture of the game. Furthermore, it gives an overview of the development process from a technical perspective.
+The following sections are aimed at developers and people who want to find out about the implementation and architecture of the game. The sections include detailed implementation information as well as guides for developers on how to change/ add functionality to the game. Furthermore, it gives an overview of the development process from a technical perspective.
 
 ## Implementation Details
 
@@ -40,7 +40,7 @@ The following pages give more detailed insights about the underlying implementat
 
 [Physics simulation](Physics)
 
-\[Output: Visualisation and rendering, audio and haptics\](Output)
+[Output](Home/Output)
 
 [Further technical aspects](Technical%20aspects)
 
