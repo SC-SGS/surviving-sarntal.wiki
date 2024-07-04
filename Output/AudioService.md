@@ -4,9 +4,9 @@ This page gives an overview of how sound is played in the game.
 
 ## Audio
 
-The audio is controlled by the AudioService, which uses Raylib to play the sound effects and the music of the game. The AudioService uses the ResourceManager to load all the sound effects and the music in memory and make available for use once the game has been started. The AudioService uses the singleton pattern
+The audio is controlled by the AudioService, which uses Raylib to play the sound effects and the music of the game. The AudioService uses the ResourceManager to load all the sound effects and the music in memory and make available for use once the game has been started.
 
-## How to add a new sound or texture? 
+## How to add a new sound or texture?
 
 In order to add a new sound/texture you will need to do the following.
 
