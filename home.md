@@ -36,6 +36,8 @@ The following pages give more detailed insights about the underlying implementat
 
 [The Game logic](The%20Game%20logic)
 
+[Game elements implementation](Game elements implementation)
+
 [Project architecture](Project%20architecture)
 
 [Physics simulation](Physics)
