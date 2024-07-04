@@ -21,6 +21,8 @@ In one time step of the physics engine, the following update steps are executed 
 * generates new chunks of the mountain
 * spawns rocks and items randomly
 
+Detailed information about the spawning can be found here: [Spawning](The-Game-logic/Physics-Engine/Spawning)
+
 ## Event Processor
 
 * performs game events (that were created based on the user inputs) and adapts the state of the hiker and inventory based on the player's input
