@@ -16,4 +16,6 @@ The item type to be spawned is selected based on predefined spawn weights. Each 
 
 ### Item Spawn Position Determination
 
-The item spawn position is selected based on the current maximum x position plus an offset so that the spawning happens off camera. The height of the spawn position is determined as an offset of the mountain height at the set position. The offset is a random number from a given range that can be configured in the configuration. 
+The item spawn position is selected based on the current maximum x position plus an offset so that the spawning happens off camera. The height of the spawn position is determined as an offset of the mountain height at the set position. The offset is a random number from a given range that can be configured in the configuration.
+
+## Rock spawning
