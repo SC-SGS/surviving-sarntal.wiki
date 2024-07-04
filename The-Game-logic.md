@@ -19,5 +19,3 @@ The game loop is structured into three phases:
 ## End of the game
 
 As soon as the hiker gets killed (zero health points or falls behind the kill bar), an end screen is displayed.
-
-Furthermore, the player can leave the game by pressing the esc key.
