@@ -12,6 +12,10 @@ Further details about the project as well as a detailed description of the proje
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
+# User Guide
+
+The following two sections aim to give potential players of the game an overview of how to start, control and play the game.
+
 ## Getting started
 
 The following page explains how to start the game: [Installing and running the game](Installing%20and%20running%20the%20game)
@@ -25,6 +29,10 @@ The following pages give an overview of the game itself and its functionalities.
 [Elements of the game](Elements%20of%20the%20game)
 
 [The Game logic](The%20Game%20logic)
+
+# Developer Guide
+
+The following sections are aimed at developers and people who want to find out about the implementation and architecture of the game. Furthermore, it gives an overview of the development process from a technical perspective.
 
 ## Implementation Details
 
