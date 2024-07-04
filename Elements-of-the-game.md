@@ -2,6 +2,16 @@
 
 This page aims to give an overview of the elements/entities occurring in the game.
 
+## **Goal of the game**
+
+The aim of the game is to achieve the highest possible score by surviving as long as possible in the Sarntal.
+
+## **End of the game**
+
+As soon as the hiker gets killed (zero health points or falls behind the kill bar), the game is over.
+
+Furthermore, the user can leave the game by pressing the esc key.
+
 ## Player
 
 The player (a hiker) is controlled by the user of the game. The state of the player is indicated by a health bar. Once the player loses all their health points, the player dies and the game ends.
