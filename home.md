@@ -40,7 +40,7 @@ The following pages give more detailed insights about the underlying implementat
 
 [Physics simulation](Physics)
 
-[Visualisation and rendering](Visualisation%20and%20rendering)
+[Output](Visualisation, Audio and Haptics)
 
 [Further technical aspects](Technical%20aspects)
 
