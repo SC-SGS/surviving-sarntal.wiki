@@ -40,7 +40,7 @@ The following pages give more detailed insights about the underlying implementat
 
 [Physics simulation](Physics)
 
-[Output](Home/Output)
+[Output](Output)
 
 [Further technical aspects](Technical%20aspects)
 
