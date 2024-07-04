@@ -50,7 +50,3 @@ The further the player progresses in the game without being killed, the higher t
 ## Coin score
 
 There is a coin score showing the amount of coins the player has collected. When the hiker picks up a coin, the coin score is increased.
-
-## World
-
-Our game includes a "World" class that contains instances of all entities.
