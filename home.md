@@ -24,11 +24,7 @@ How to control the game is explained here: [Input and Controls](Controls)
 
 ## The game 'Surviving Sarntal'
 
-The following pages give an overview of the game itself and its functionalities.
-
-[Elements of the game](Elements%20of%20the%20game)
-
-[The Game logic](The%20Game%20logic)
+The following pages give an overview of the game itself and its functionalities: [Elements of the game](Elements%20of%20the%20game)
 
 # Developer Guide
 
@@ -37,6 +33,8 @@ The following sections are aimed at developers and people who want to find out a
 ## Implementation Details
 
 The following pages give more detailed insights about the underlying implementation of the game.
+
+[The Game logic](The%20Game%20logic)
 
 [Project architecture](Project%20architecture)
 
