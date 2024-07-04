@@ -14,7 +14,7 @@ The game loop is structured into three phases:
 
 1. handling and processing the input from the player (handled in InputHandler.cpp and EventProcessor.cpp) ([detailed information on how the input is handled](The%20Game%20logic/InputHandler))
 2. processing the queued events -\> adapting the game state and game entities based on the player's input and in-game dynamics (handled in PhysicsEngine.cpp) ([detailed information on how the physics engine is composed](The%20Game%20logic/Physics%20Engine))
-3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp) [(detailed information about the renderer)](Visualisation%20and%20rendering)
+3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp) ([Renderer](Output))
 
 ## End of the game
 
