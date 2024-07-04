@@ -16,9 +16,7 @@ We use \`spdlog\` for logging because it is a fast, header-only C++ logging libr
 
 `int main()`
 
-`{`
-
-`spdlog::info("Welcome to spdlog!");`
+`{ spdlog::info("Welcome to spdlog!");`
 
 `spdlog::error("Some error message with arg: {}", 1);`
 
@@ -30,13 +28,13 @@ We use \`spdlog\` for logging because it is a fast, header-only C++ logging libr
 
 `spdlog::info("Positional args are {1} {0}..", "too", "supported");`
 
- `spdlog::info("{:<30}", "left aligned");`
+`spdlog::info("{:<30}", "left aligned");`
 
 `spdlog::set_level(spdlog::level::debug); // Set global log level to debug`
 
 `spdlog::debug("This message should be displayed..");`
 
-`// change log pattern` 
+`// change log pattern`
 
 `spdlog::set_pattern("[%H:%M:%S %z] [%n] [%^---%L---%$] [thread %t] %v");`
 
@@ -46,6 +44,4 @@ We use \`spdlog\` for logging because it is a fast, header-only C++ logging libr
 
 `// remove (depending on SPDLOG_ACTIVE_LEVEL) the call on the release code.`
 
- `SPDLOG_TRACE("Some trace message with param {}", 42); SPDLOG_DEBUG("Some debug message");`
-
-`` } ``` ``
+`` SPDLOG_TRACE("Some trace message with param {}", 42); SPDLOG_DEBUG("Some debug message"); } ``` ``
