@@ -4,8 +4,6 @@ This page aims to give an overview of further technical aspects of the game.
 
 ## Libraries
 
-### Raylib
-
 ### Spdlog
 
 We use \`spdlog\` for logging because it is a fast, header-only C++ logging library. It is designed to be simple yet powerful, providing a wide range of features, including various log levels, formatting options, and multiple logging sinks.
@@ -45,3 +43,5 @@ We use \`spdlog\` for logging because it is a fast, header-only C++ logging libr
 `// remove (depending on SPDLOG_ACTIVE_LEVEL) the call on the release code.`
 
 `` SPDLOG_TRACE("Some trace message with param {}", 42); SPDLOG_DEBUG("Some debug message"); } ``` ``
+
+### Raylib
