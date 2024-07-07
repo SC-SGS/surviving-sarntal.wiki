@@ -1,6 +1,6 @@
-## User Guide
+### User Guide
 
-### Getting started
+**Getting started**
 
 [Installing and running the game](Installing%20and%20running%20the%20game)
 
@@ -8,8 +8,24 @@
 
 [Elements of the game](Elements%20of%20the%20game)
 
-## Developer Guide
+### Developer Guide
 
-### Implementation
+**Implementation Details**
 
-### DevOps
+[The Game logic](The%20Game%20logic)
+
+[Game elements implementation](Game%20elements%20implementation)
+
+[Project architecture](Project%20architecture)
+
+[Physics simulation](Physics)
+
+[Output](Output)
+
+[Further technical aspects](Technical%20aspects)
+
+**Game development process**
+
+[Dev Ops](DevOps)
+
+[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
