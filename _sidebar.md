@@ -1,3 +1,5 @@
+[Back to home page](Home)
+
 ### User Guide
 
 **Getting started**
