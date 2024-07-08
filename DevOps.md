@@ -30,3 +30,7 @@ We have established some code guidelines that are statically checked with clang-
 
 In addition to the pipeline, the code base is kept clean with commit hooks, running clang-format and clang-tidy on the changed files and blocking a commit locally if the changes do not adhere to our guidelines.
 This redundancy might seem strict at first, but it has helped us keep the code quality high even when the runner for the pipeline was down. 
+
+## Code Documentation: Doxygen
+
+**TODO**
