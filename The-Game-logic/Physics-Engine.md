@@ -15,7 +15,8 @@ The first case also shows the need for interpolation between to physics steps in
 
 Implementation-wise, multiple options for where to place the physics loop were considered, most notably we discussed putting it on a concurrent thread or "in the main loop". We [decided](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Implementation%20and%20Architecture%20Decisions#architecture-decisions) on the latter option, placing it in between receiving the user input and rendering a frame. Using time accumulation, the physics are still independent from the frame rate despite only being called between two frames. The [update() method](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.cpp?ref_type=heads#L21) implements this idea.
 
-`void PhysicsEngine::update(std::queue<GameEvent> &events) {
+```
+void PhysicsEngine::update(std::queue<GameEvent> &events) {
     auto currentTime = static_cast<floatType>(GetTime()); // TODO should this be GetFrameTime()?
     const floatType frameTime = currentTime - this->timeLastUpdate;
     this->timeLastUpdate = currentTime;
@@ -31,7 +32,7 @@ Implementation-wise, multiple options for where to place the physics loop were c
     this->interpolator.interpolate(alpha);
     this->eventProcessor.clearRepeatedEvents();
 }
-`
+```
 
 One can imagine the algorithm above as follows:
 - Having rendered the current state, we measure the time between the last frame and the current frame. **Time is produced by the renderer**
@@ -45,7 +46,7 @@ This has some benefits in both the above cases.
 If the physics are slower than the renderer, the rendered state is still at most one frame behind the actual state. 
 If the physics are faster than the renderer, then the rendered state will at most one time step deltaT behind the actual state.
 
-For more details, see the game engineering evergreen [Fix Your Timestep](https://web.archive.org/web/20130328024036/http://gafferongames.com/game-physics/fix-your-timestep/)
+For more details, see the game engineering evergreen [Fix Your Timestep](https://web.archive.org/web/20130328024036/http://gafferongames.com/game-physics/fix-your-timestep/).
 
 ## What happend in a time step?
 
@@ -100,3 +101,7 @@ Note: The inputs are gathered once per frame, since the raylib library used for 
 
 * destructs items and rocks when they fall behind the world border, so that they are no longer visible
 * destructs mountain that is no longer visible
+
+## Theory
+
+To the [theoretical foundations of our physics simulation](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Physics).
