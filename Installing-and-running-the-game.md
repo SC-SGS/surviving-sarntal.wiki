@@ -1,26 +1,50 @@
-## Purpose
+## Installing the game
 
-This page explains how users can install and run the game 'Surviving Sarntal'.
+You can use the included scripts to install all the dependencies needed to run the game. If you are interested in developing the game, see the section below.
 
-## Dependencies
 
-If you are running the game for the first time, make sure, you have all dependencies installed by running the setup script.
 
-```
-source build-utils/setup_run.sh
+### Installing the dependencies
+
+If you only want to run the game, you can use the `user_setup.sh` script to install the needed packages. You only need to run the following command.  
+
+```bash
+source build-utils/user_setup.sh
 ``` 
-This will install the following dependencies on your machine:
 
-**TODO**
+The script is platform-agnostic and should work on most platforms. Below you can see some more platform specific information and how to install the needed packages manually.
 
-For a more extensive list of dependencies, needed for testing, code coverage and more, run the test setup script instead.
+#### MacOS
 
+You will need Homebrew to install the packages.
+If you do not have Homebrew installed, you can do it from [here](https://docs.brew.sh/Installation) or run the `user_setup.sh` script to install it. 
+
+Install the following packages with Homebrew:
+
+```bash
+brew install cmake sdl2
 ```
-source build-utils/setup_test.sh
-``` 
-This will install the following dependencies in addition to the ones mentioned above on your machine:
+On MacOS you also have to make sure the cmake can find the location of your SDL2 installation. Our cmake script uses the following bash line to determine the version. You can run the line yourself to make sure everything is in order. 
+```bash
+brew info sdl2 | grep 'Cellar/sdl2' | awk '{print $1}'
+```
+The output should be something like `/opt/homebrew/Cellar/sdl2/2.30.7`
 
-**TODO**
+#### Ubuntu
+
+The following packages will be installed: 
+
+- build-essential
+- cmake
+- xorg-dev
+- libsdl2-dev
+
+You can do this manually by running the following commands:
+
+```bash 
+sudo apt-get update
+sudo apt-get install -y build-essential cmake xorg-dev libsdl2-dev
+```
 
 ## Running the Game
 
