@@ -24,7 +24,7 @@ Install the following packages with Homebrew:
 ```bash
 brew install cmake sdl2
 ```
-On MacOS you also have to make sure the cmake can find the location of your SDL2 installation. Our cmake script uses the following bash line to determine the version. You can run the line yourself to make sure everything is in order. 
+On MacOS you also have to make sure the cmake can find the location of your SDL2 installation. Our cmake script uses the following bash line to determine the location. You can run the line yourself to make sure everything is in order. 
 ```bash
 brew info sdl2 | grep 'Cellar/sdl2' | awk '{print $1}'
 ```
@@ -32,7 +32,7 @@ The output should be something like `/opt/homebrew/Cellar/sdl2/2.30.7`
 
 #### Ubuntu
 
-The following packages will be installed: 
+The following packages will be installed with the scripts: 
 
 - build-essential
 - cmake
@@ -48,10 +48,39 @@ sudo apt-get install -y build-essential cmake xorg-dev libsdl2-dev
 
 ## Running the Game
 
-Having installed the dependencies, execute the [run script](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/build-utils/run.sh?ref_type=heads) in order to run the game. 
+Having installed the dependencies, execute the [run.sh script](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/build-utils/run.sh?ref_type=heads) in order to run the game. 
 
 ```
 source build-utils/run.sh
+```
+
+## Developing the Game
+
+If you wish to take part in the development of the game, you will also need the following tools and libraries. Make sure you have installed the needed dependencies for running the game before continuing.
+
+- clang-tidy 
+- clang-format 
+- git 
+- pre-commit 
+- python3 
+- lcov
+
+#### MacOS
+
+You will need Homebrew to install the needed dependencies. For more information, see the above section on installing the game.
+
+You can install the packages manually by running the following command. 
+
+```bash
+brew install clang-tidy clang-format git pre-commit python3 lcov
+```
+
+#### Ubuntu 
+You can install the packages manually by running the following command. 
+
+```bash
+sudo apt-get update
+sudo apt-get install -y clang-tidy clang-format git pre-commit python3 lcov
 ```
 
 ## Testing the Game
