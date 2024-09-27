@@ -24,6 +24,8 @@ Install the following packages with Homebrew:
 ```bash
 brew install cmake sdl2
 ```
+
+If have already installed sdl2, make sure to not install it again with another version, because then the build script does not work.
 On MacOS you also have to make sure the cmake can find the location of your SDL2 installation. Our cmake script uses the following bash line to determine the location. You can run the line yourself to make sure everything is in order. 
 ```bash
 brew info sdl2 | grep 'Cellar/sdl2' | awk '{print $1}'
