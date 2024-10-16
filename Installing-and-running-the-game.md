@@ -56,6 +56,11 @@ Having installed the dependencies, execute the [run.sh script](https://gitlab-si
 source build-utils/run.sh
 ```
 
+Notice that building and running the game using this script will create a cmake-build-debug directory.
+It does not however, clear previous builds.
+Depending on the configuration of your IDE, this may lead to conflicts when switching between running from terminal using this script and running from your IDE.
+Usually, this problem is easily resolved by deleting the `./cmake-build-debug` directory.
+
 ## Developing the Game
 
 If you wish to take part in the development of the game, you will also need the following tools and libraries. Make sure you have installed the needed dependencies for running the game before continuing.
@@ -93,6 +98,11 @@ There are multiple options for testing the game at your disposal. To execute the
 source build-utils/test.sh
 ```
 
+Test coverage can be generated via
+```bash
+source build-utils/test_coverage.sh
+```
+
 To run with coverage, run
 
 ```bash
@@ -106,4 +116,6 @@ source build-utils/test_and_run_with_cov.sh
 ```
 
 The coverage reports are saved as `cmake-build-debug/coverage/reports/index.html` and can be opened with any browser and some IDEs.
+The `test.sh` script does not delete a previous `./cmake-build-debug` directory, which may cause conflicts (see section on running).
+The coverage scripts always remove previous build directories. 
 
