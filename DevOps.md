@@ -42,5 +42,7 @@ If you do not have doxygen installed, you will be prompted to confirm the script
 The generated docs can be found in the `./docs` directory.
 To view it, open `./docs/html/index.html` in your favorite browser or generate a `refman.pdf` using
 
-`cd docs/latex\
-make`
+```
+cd docs/latex
+make
+```
