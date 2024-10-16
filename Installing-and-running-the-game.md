@@ -52,7 +52,7 @@ sudo apt-get install -y build-essential cmake xorg-dev libsdl2-dev
 
 Having installed the dependencies, execute the [run.sh script](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/build-utils/run.sh?ref_type=heads) in order to run the game. 
 
-```
+```bash
 source build-utils/run.sh
 ```
 
@@ -89,19 +89,19 @@ sudo apt-get install -y clang-tidy clang-format git pre-commit python3 lcov
 
 There are multiple options for testing the game at your disposal. To execute the unit tests with coverage, run
 
-```
+```bash
 source build-utils/test.sh
 ```
 
 To run with coverage, run
 
-```
+```bash
 source build-utils/run_with_cov.sh
 ```
 
 To get a combined coverage report, run
 
-```
+```bash
 source build-utils/test_and_run_with_cov.sh
 ```
 
