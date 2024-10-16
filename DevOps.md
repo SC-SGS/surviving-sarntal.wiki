@@ -36,7 +36,9 @@ This redundancy might seem strict at first, but it has helped us keep the code q
 Since GitLab pages is not available to us in this self-hosted version, and we do not want to keep the created docs in our repo, we instead offer a `generate_docs.sh` script that creates the documentaion.
 From the root directory, simply run
 
-`source build-utils/generate_docs.sh`
+```
+source build-utils/generate_docs.sh
+```
 
 If you do not have doxygen installed, you will be prompted to confirm the script installing it for you.
 The generated docs can be found in the `./docs` directory.
