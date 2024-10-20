@@ -1,6 +1,7 @@
 ---
 title: Terrain
 ---
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -17,13 +18,10 @@ Therefore, it is set to $t_0 = 0$ for the first point and calculated using eucli
 To get the position of the terrain at a given $t$ we combine the two spline evaluations into a point $(H_x(t), H_y(t))^T$.
 We can calculate the $C^1$-continuous Hermite-Spline $H_{i,x}(t)$ between a given start and end point $x_{i}, x_{i+1}$ using start and end derivatives $dx_{i}, dx_{i+1}$ and a start value $t_i$ for $t$ as follows. The procedure is analogous for $H_{i,y}(t)$.
 
-% For given start and end points ($(x_s, y_s), (x_e, y_e)$), a given start $t_s$ and given start and end derivatives $(dx_s, dy_s), (dx_e, dy_e)$, we calculate the appropriate splines $H_x(t), H_y(t)$ in the following way:\\
-\begin{align}
-  t_{i+1} = & t_{i} + \sqrt{(x_{i+1} - x_{i})^2 + (y_{i+1} - y_{i})^2} \\
-  H_{i,x}(t) = & (1- 3t^2 + 2t^3)x_{i} + (3t^2 - 2t^3)x_{i+1} \notag\\
-  & + (t-2t^2 + t^3)(x_{i+1}-x_{i})dx_{i} \notag\\
-  & + (t^3 - t^2)(x_{i+1}-x_{i})dx_{i+1} 
-\end{align}
+% For given start and end points ($(x_s, y_s), (x_e, y_e)$), a given start $t_s$ and given start and end derivatives $(dx_s, dy_s), (dx_e, dy_e)$, we calculate the appropriate splines $H_x(t), H_y(t)$ in the following way:
+
+  $t_{i+1} = & t_{i} + \sqrt{(x_{i+1} - x_{i})^2 + (y_{i+1} - y_{i})^2}$ \\
+  $H_{i,x}(t) = & (1- 3t^2 + 2t^3)x_{i} + (3t^2 - 2t^3)x_{i+1} + (t-2t^2 + t^3)(x_{i+1}-x_{i})dx_{i} + (t^3 - t^2)(x_{i+1}-x_{i})dx_{i+1}$
 
 We also experimented with $C^2$-continuous splines. 
 In contrast to our method, here the first derivatives at the start and end of a spline are determined by conditions for the second order derivatives and do not need to be provided.
@@ -34,16 +32,11 @@ For this reason, we chose to stick with $C^1$-continuous splines and provide the
 These first order derivatives can be freely chosen but need to match at the borders between splines since the splines are $C^1$-continuous.
 Therefore, we provided the start derivative $(dx_0, dy_0)^T = (1, 0)^T$ that corresponds to even terrain. 
 From there, we set the derivative of the end of a spline piece to the slope for piecewise linear interpolation:
-\begin{align}
-  & \forall i\in\{0,1, \dots, n-1\}: \notag\\
-  & \quad (dx_{i+1}, dy_{i+1}) = (x_{i+1} - x_i, y_{i+1} - y_i)
-\end{align}
+  $\forall i\in\{0,1, \dots, n-1\}:\quad (dx_{i+1}, dy_{i+1}) = (x_{i+1} - x_i, y_{i+1} - y_i)$
 
 The individual spline pieces $H_i(t) = (H_{i, x}(t), H_{i, y}(t))^T$ are then combined into one continuous function $H(t)$, that allows us to interpolate the terrain at any $t$-value between the first and last point.
 Using this method, we can generate a spline-based interpolation of the ground points in an online setting which we need for the terrain generation.
 %This is particularly useful for the generation of the terrain, where the points are generated iteratively using the existing spline representation.
-
-A good overview over hermite splines is given in \cite{NumerischeGrundlagen2024}.
 
 # Generation
 
