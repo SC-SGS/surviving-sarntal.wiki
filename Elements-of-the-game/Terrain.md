@@ -5,6 +5,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -33,7 +34,7 @@ For this reason, we chose to stick with $C^1$-continuous splines and provide the
 These first order derivatives can be freely chosen but need to match at the borders between splines since the splines are $C^1$-continuous.
 Therefore, we provided the start derivative $(dx_0, dy_0)^T = (1, 0)^T$ that corresponds to even terrain. 
 From there, we set the derivative of the end of a spline piece to the slope for piecewise linear interpolation:
-  $\forall i\in\{0,1, \dots, n-1\}:\quad (dx_{i+1}, dy_{i+1}) = (x_{i+1} - x_i, y_{i+1} - y_i)$
+  $$\forall i\in\{0,1, \dots, n-1\}:\quad (dx_{i+1}, dy_{i+1}) = (x_{i+1} - x_i, y_{i+1} - y_i)$$
 
 The individual spline pieces $H_i(t) = (H_{i, x}(t), H_{i, y}(t))^T$ are then combined into one continuous function $H(t)$, that allows us to interpolate the terrain at any $t$-value between the first and last point.
 Using this method, we can generate a spline-based interpolation of the ground points in an online setting which we need for the terrain generation.
@@ -46,16 +47,11 @@ Similarily, whenever a biome is no longer visible it is removed from the terrrai
 The basepoints used to specify the ground of each biome are generated in an iterative manner.
 The overall form of the ground in a biome is specified by the terrain phases $ph_1, ph_2, \dots, ph_n$ of this biome as well as a special starting terrain phase $ph_{s}$ that determines the first few point of the ground.
 Here, each terrain phase has the following format:
-\begin{align}
-  & ph = (\delta v, r, m) && \text{where:} \\
-  & \delta v \in\R^2: && \text{Average vector to be added to }\notag\\
-  & && \text{the last point to generate the next one} \notag\\
-  & r \in [0,1): && \text{Randomness, specifies how much we can} \notag\\
-  & && \text{rotate the average vector to generate} \notag\\
-  & && \text{the next point}\notag\\
-  & m \in \N: && \text{Number of points to be generated using} \notag\\
-  & && \text{this phase before selecting a new phase} \notag
-\end{align}
+  $$ ph = (\delta v, r, m)$$
+Where:
+  $\delta v \in\R^2$: Average vector to be added to the last point to generate the next one
+  $r \in [0,1)$: Randomness, specifies how much we can rotate the average vector to generate the next point
+  $m \in \N$: Number of points to be generated using this phase before selecting a new phase
 
 To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ and a terrain phase $ph = (\delta v, r, m)$, we first determine the \hyperref[angleRange]{angular range} $[min, max]$ in which generation of a new point is allowed using the Algorithm \ref{alg:maxAngleCalc} for $max$ and its anologon for $min$.
 Then, we generate a new point by adding $\delta v$ rotated to a random angle in the range $[min , max]$. 
@@ -71,7 +67,6 @@ Determining $min$ and $max$ in an example case is illustrated in Figure \ref{pic
 \imagewithwidth{figures/CalculateAngleRange.pdf}{1.05\columnwidth}{pic:calculateAngleRange}{Calculating the range $[min, max]$ of angles in which the generation of a new point from the last point of the existing terrain and using a given terrain phase $(\delta v, r, m)$ is possible.}{}
 
 ## Retracing
-\label{retracing}
 Although we check all constraints for every generated point, sometimes we cannot generate a new point from the existing terrain. 
 Then, we need to retrace parts of the previously generated terrain.
 To do so, we remove a fixed number of points from the terrain. 
@@ -79,59 +74,11 @@ After that, the generation continues normally. Retracing is illustrated in Figur
 
 \imagewithwidth{figures/Retrace.pdf}{\columnwidth}{pic:retrace}{Trying to generate a new point with the current terrain phase $ph=(\delta v, r, m)$ when the constraints do not allow that. Results in retracing, that is removing of the last few generated points.}{}
 
-\vspace{-\abovedisplayskip}
 If we cannot regenerate all points that were removed before we retrace again, then we increment how many points need to be removed by a fixed number and retrace again.
 We also tried an exponentially increasing retrace count. 
 However, that regularily lead to the entire ground being regenerated which took longer overall. Therefore, we decided to use the linearly increasing retrace count.
 
-%\imagewithwidth{figures/Retrace.pdf}{\columnwidth}{pic:retrace}{Trying to generate a new point with the current terrain phase $ph=(\delta v, r, m)$ when the constraints do not allow that. Results in retracing, that is removing of the last few generated points.}{}
-
-%Including the retracing we get the procedure in \hyperref[alg:maxAngleCalc]{Algorithm \ref{alg:genGround}} for generating the ground of a biome of specified length.
-
-%{
-%  \centering
-%  \begin{figure}[h]
-%  %\begin{minipage}{0.485\textwidth}
-%    \vspace{-\abovedisplayskip}
-%    \begin{algorithm}[H]
-%    \caption{Generating the ground of a biome}\label{alg:genGround}
-%    \hspace*{\algorithmicindent} \textbf{Input:} $ph_{s} = (\delta v, 0, m) \in\R^2\times\{0\}\times \N, $\\
-%    \hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} $phases = \{ph_1, \dots, ph_n | ph_i = $ \\
-%    \hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} \hphantom{$phases = \{\}$} $(\delta v_i, r_i, m_i)\in\R^2\times[0,1)\times \N\}$\\
-%    %\hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} $phases = \{ph_1, \dots, ph_n | ph_i = (\delta v_i, r_i, m_i)\in\R^2\times[0,1)\times \N\}$\\
-%    \hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} $p_0\in \R^2, length \in \R$\\
-%    \hspace*{\algorithmicindent} \textbf{Output:} $ground = (p_0, p_1, \dots, p_k) \in (\R^2)^{k+1}$
-%      \begin{algorithmic}[1]
-%      \Procedure{GenerateGround}{$ph_{s}, phases, p_0, length$}
-%      \State $ph \gets ph_{start}, p \gets p_0, t\gets t_0$
-%      \State $ground \gets (p_0), phasePointCount \gets 0$
-%      \While{$p_x < p_{0,x} + length$}
-%        \If{$pointCount = r$} 
-%          \State \algorithmiccomment{All points of current phase generated}
-%          \State $ph \gets$ \Call{RandomPhase}{$phases$}
-%          \State $phasePointCount = 0$
-%        \EndIf
-%        \State $terrain \gets$ \Call{CalculateTerrain}{$ground$}
-%        \State \Comment{\parbox[t]{.8\linewidth}{Terrain within fixed range of last point in $ground$. Needed to check all constraints.}}
-%        \vspace{.1cm}
-%        \State $p_{new} \gets$ \Call{GenerateNewPoint}{$ph, p, terrain$}
-%        \If{$p_{new} = \bot$} \Comment{Can't generate next point}
-%          \State \Call{Retrace}{$ground$}
-%        \Else
-%          \State $ground.add(p_{new})$
-%          \State $p \gets p_{new}$
-%        \EndIf
-%      \EndWhile
-%      \State \Return $ground$
-%      \EndProcedure
-%      \end{algorithmic}
-%    \end{algorithm}
-%  %\end{minipage}
-%\end{figure}
-%}
-
 # Contraints
-\label{constraints}
 To determine the anglular range for generation and to verify that the newly generated point is appropriate, we formulate several constraints on the terrain.
 These constraints ensure that the terrain does not intersect with itself, that there are no too thin parts in the terrain, that it is navigatable by the hiker, and does not generate backwards.
 The problems that would arise in the terrain generation should these constraints be violated can be seen in Figure \ref{fig:constraints}.
@@ -204,26 +151,17 @@ The problems that would arise in the terrain generation should these constraints
   \caption{Examples of terrains that could be generated if the constraints are ignored.}
   \label{fig:constraints}
 \end{figure}
-\vspace{-\abovedisplayskip}
 
-\newpage
 # Representation
 
 For both rendering and collision detection with rocks and the hiker, the spline-based representation of the terrain is impractical. 
 Therefore, the splines are approximated differently for each purpose:
 
-\noindent\textbf{Rendering:}\\
+## Rendering 
 To make the terrain visually appealing, the ground $H(t)$ is approximated by a polyline $T_{rend}$ with a relatively high resolution $res_{rend}$:
-\begin{align}
-  T_{rend} = & \left(\vphantom{\floor*{\frac{t_n}{res_{rend}} - 1}}H(0), H(res_{rend}), H(2\cdot res_{rend}), \dots, \right. \notag\\
-  & \left. H\left(\floor*{\frac{t_n}{res_{rend}} - 1}\cdot res_{rend}\right), H(t_n)\right)
-\end{align}
+$$ T_{rend} = & \left(H(0), H(res_{rend}), H(2\cdot res_{rend}), \dots, H\left(\floor*{\frac{t_n}{res_{rend}} - 1}\cdot res_{rend}\right), H(t_n)\right)$$
 
-\noindent\textbf{Collision Detection:}\\
+## Collision Detection
 To improve performance, the ground is approximated by a polyline $T_{i,cd}$ for each spline-piece $H_i(t)$ using a coarser resolution $res_{cd}$. Combining all of these piecewise approximations into one results in the representation $T_{cd}$ for collision detection:
-\begin{align}
-  & \forall i\in\{0,1, \dots, n-1\}:\notag\\
-  & \quad T_{i, cd} = \left(\vphantom{\floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}}\right.H(t_i), H(t_i + res_{cd}), H(t_i + 2\cdot res_{cd}), \dots, \notag\\
-  & \quad \hphantom{T_{i, cd} = }\left.H\left(t_i + \floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}\cdot res_{cd}\right), H(t_{i+1})\right)
-\end{align}
+$$\forall i\in\{0,1, \dots, n-1\}:\quad T_{i, cd} = \left(H(t_i), H(t_i + res_{cd}), H(t_i + 2\cdot res_{cd}), \dots,H\left(t_i + \floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}\cdot res_{cd}\right), H(t_{i+1})\right)$$
 This type of segmented representation is particulatrily useful for an efficient preselection of relevant terrain sections in the collision detection (see section \ref{sec:terrainCD}).
