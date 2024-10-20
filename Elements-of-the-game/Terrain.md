@@ -13,6 +13,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -170,7 +171,7 @@ Therefore, the splines are approximated differently for each purpose:
 ## Rendering 
 To make the terrain visually appealing, the ground $H(t)$ is approximated by a polyline $T_{rend}$ with a relatively high resolution $res_{rend}$:
 
-$$ T_{rend} = & \left(H(0), H(res_{rend}), H(2\cdot res_{rend}), \dots, H\left(\floor*{\frac{t_n}{res_{rend}} - 1}\cdot res_{rend}\right), H(t_n)\right)$$
+$$ T_{rend} = \left(H(0), H(res_{rend}), H(2\cdot res_{rend}), \dots, H\left(\floor*{\frac{t_n}{res_{rend}} - 1}\cdot res_{rend}\right), H(t_n)\right)$$
 
 ## Collision Detection
 To improve performance, the ground is approximated by a polyline $T_{i,cd}$ for each spline-piece $H_i(t)$ using a coarser resolution $res_{cd}$. Combining all of these piecewise approximations into one results in the representation $T_{cd}$ for collision detection:
