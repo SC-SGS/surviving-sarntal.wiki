@@ -2,6 +2,7 @@
 title: Terrain
 ---
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -77,16 +78,23 @@ If we cannot regenerate all points that were removed before we retrace again, th
 We also tried an exponentially increasing retrace count. 
 However, that regularily lead to the entire ground being regenerated which took longer overall. Therefore, we decided to use the linearly increasing retrace count.
 
+$$x_{test}$$
+
 # Contraints
 To determine the anglular range for generation and to verify that the newly generated point is appropriate, we formulate several constraints on the terrain.
 These constraints ensure that the terrain does not intersect with itself, that there are no too thin parts in the terrain, that it is navigatable by the hiker, and does not generate backwards.
 The problems that would arise in the terrain generation should these constraints be violated can be seen here:
+
 TODO: figures
+
+$$x_{test}$$
 
 # Representation
 
 For both rendering and collision detection with rocks and the hiker, the spline-based representation of the terrain is impractical. 
 Therefore, the splines are approximated differently for each purpose:
+
+$$x_{test}$$
 
 ## Rendering 
 To make the terrain visually appealing, the ground $H(t)$ is approximated by a polyline $T_{rend}$ with a relatively high resolution $res_{rend}$:
