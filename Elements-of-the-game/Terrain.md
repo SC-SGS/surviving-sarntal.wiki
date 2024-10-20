@@ -7,6 +7,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -50,21 +51,22 @@ The overall form of the ground in a biome is specified by the terrain phases $ph
 Here, each terrain phase has the following format:
   $$ ph = (\delta v, r, m)$$
 Where:
+
   $\delta v \in\R^2$: Average vector to be added to the last point to generate the next one.
 
   $r \in [0,1)$: Randomness, specifies how much we can rotate the average vector to generate the next point.
 
   $m \in \N$: Number of points to be generated using this phase before selecting a new phase.
 
-To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ and a terrain phase $ph = (\delta v, r, m)$, we first determine the \hyperref[angleRange]{angular range} $[min, max]$ in which generation of a new point is allowed using the Algorithm \ref{alg:maxAngleCalc} for $max$ and its anologon for $min$.
+To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ and a terrain phase $ph = (\delta v, r, m)$, we first determine the angular range $[min, max]$ in which generation of a new point is allowed.
 Then, we generate a new point by adding $\delta v$ rotated to a random angle in the range $[min , max]$. 
-If the anglular range $[min, max]$ is empty, no such point can be generated. 
-Therefore, we need to \hyperref[retracing]{retrace} some of the already generated points and try to generate the terrain starting from an earlier point.
+If the angular range $[min, max]$ is empty, no such point can be generated. 
+Therefore, we need to retrace some of the already generated points and try to generate the terrain starting from an earlier point.
 
-## Calculating the anglular range
+## Calculating the angular range
 The angular range in which generation is allowed is defined by a $min$ and $max$ angle which are determined using a bisection method.
-More precisely, we iteratively determine these angles by trying different angles and checking wheter the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
-The delta angle $\delta_a$ in beween tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
+More precisely, we iteratively determine these angles by trying different angles and checking whether the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
+The delta angle $\delta_a$ in between tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
 Determining $min$ and $max$ in an example case is illustrated in Figure \ref{pic:calculateAngleRange}.
 
 \imagewithwidth{figures/CalculateAngleRange.pdf}{1.05\columnwidth}{pic:calculateAngleRange}{Calculating the range $[min, max]$ of angles in which the generation of a new point from the last point of the existing terrain and using a given terrain phase $(\delta v, r, m)$ is possible.}{}
