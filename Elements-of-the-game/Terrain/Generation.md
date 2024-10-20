@@ -25,7 +25,7 @@ The delta angle $\delta_a$ in between tried angles is halfed for every successfu
 
 Determining $min$ and $max$ in an example case is illustrated in the following:
 
-![AngleCalc](uploads/b74b8f56ecaa9dc445c19dbc786dbd74/AngleCalc.png)
+![AngleCalc](uploads/d235c1d011c5726e4332c2a4017246ab/AngleCalc.png)
 
 ## Retracing
 Although we check all constraints for every generated point, sometimes we cannot generate a new point from the existing terrain. 
