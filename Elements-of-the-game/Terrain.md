@@ -6,6 +6,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -49,9 +50,11 @@ The overall form of the ground in a biome is specified by the terrain phases $ph
 Here, each terrain phase has the following format:
   $$ ph = (\delta v, r, m)$$
 Where:
-  $\delta v \in\R^2$: Average vector to be added to the last point to generate the next one
-  $r \in [0,1)$: Randomness, specifies how much we can rotate the average vector to generate the next point
-  $m \in \N$: Number of points to be generated using this phase before selecting a new phase
+  $\delta v \in\R^2$: Average vector to be added to the last point to generate the next one.
+
+  $r \in [0,1)$: Randomness, specifies how much we can rotate the average vector to generate the next point.
+
+  $m \in \N$: Number of points to be generated using this phase before selecting a new phase.
 
 To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ and a terrain phase $ph = (\delta v, r, m)$, we first determine the \hyperref[angleRange]{angular range} $[min, max]$ in which generation of a new point is allowed using the Algorithm \ref{alg:maxAngleCalc} for $max$ and its anologon for $min$.
 Then, we generate a new point by adding $\delta v$ rotated to a random angle in the range $[min , max]$. 
