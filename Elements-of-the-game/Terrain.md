@@ -10,6 +10,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -172,6 +173,7 @@ $$ T_{rend} = & \left(H(0), H(res_{rend}), H(2\cdot res_{rend}), \dots, H\left(\
 ## Collision Detection
 To improve performance, the ground is approximated by a polyline $T_{i,cd}$ for each spline-piece $H_i(t)$ using a coarser resolution $res_{cd}$. Combining all of these piecewise approximations into one results in the representation $T_{cd}$ for collision detection:
 
-$$\forall i\in\{0,1, \dots, n-1\}: T_{i, cd} = \left(H(t_i), H(t_i + res_{cd}), H(t_i + 2\cdot res_{cd}), \dots,H\left(t_i + \floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}\cdot res_{cd}\right), H(t_{i+1})\right)$$
+$$\forall i\in\{0,1, \dots, n-1\}:$$
+$$ T_{i, cd} = \left(H(t_i), H(t_i + res_{cd}), H(t_i + 2\cdot res_{cd}), \dots,H\left(t_i + \floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}\cdot res_{cd}\right), H(t_{i+1})\right)$$
 
 This type of segmented representation is particulatrily useful for an efficient preselection of relevant terrain sections in the collision detection (see section \ref{sec:terrainCD}).
