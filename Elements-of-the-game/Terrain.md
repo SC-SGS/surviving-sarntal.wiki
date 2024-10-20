@@ -2,6 +2,7 @@
 title: Terrain
 ---
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -17,8 +18,6 @@ Therefore, it is set to $t_0 = 0$ for the first point and calculated using eucli
 
 To get the position of the terrain at a given $t$ we combine the two spline evaluations into a point $(H_x(t), H_y(t))^T$.
 We can calculate the $C^1$-continuous Hermite-Spline $H_{i,x}(t)$ between a given start and end point $x_{i}, x_{i+1}$ using start and end derivatives $dx_{i}, dx_{i+1}$ and a start value $t_i$ for $t$ as follows. The procedure is analogous for $H_{i,y}(t)$.
-
-% For given start and end points ($(x_s, y_s), (x_e, y_e)$), a given start $t_s$ and given start and end derivatives $(dx_s, dy_s), (dx_e, dy_e)$, we calculate the appropriate splines $H_x(t), H_y(t)$ in the following way:
 
   $t_{i+1} = & t_{i} + \sqrt{(x_{i+1} - x_{i})^2 + (y_{i+1} - y_{i})^2}$ \\
   $H_{i,x}(t) = & (1- 3t^2 + 2t^3)x_{i} + (3t^2 - 2t^3)x_{i+1} + (t-2t^2 + t^3)(x_{i+1}-x_{i})dx_{i} + (t^3 - t^2)(x_{i+1}-x_{i})dx_{i+1}$
@@ -36,7 +35,6 @@ From there, we set the derivative of the end of a spline piece to the slope for 
 
 The individual spline pieces $H_i(t) = (H_{i, x}(t), H_{i, y}(t))^T$ are then combined into one continuous function $H(t)$, that allows us to interpolate the terrain at any $t$-value between the first and last point.
 Using this method, we can generate a spline-based interpolation of the ground points in an online setting which we need for the terrain generation.
-%This is particularly useful for the generation of the terrain, where the points are generated iteratively using the existing spline representation.
 
 # Generation
 
@@ -61,90 +59,12 @@ To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ a
 Then, we generate a new point by adding $\delta v$ rotated to a random angle in the range $[min , max]$. 
 If the anglular range $[min, max]$ is empty, no such point can be generated. 
 Therefore, we need to \hyperref[retracing]{retrace} some of the already generated points and try to generate the terrain starting from an earlier point.
-%The procedure for generation a new point is described in \hyperref[alg:genNextPoint]{Algorithm \ref{alg:genNextPoint}}.
-
-%{
-%
-%  \centering
-%  \begin{figure}[h]
-%  % \begin{minipage}{0.485\textwidth}
-%    \vspace{-\abovedisplayskip}
-%    \begin{algorithm}[H]
-%    \caption{Generating a new point}\label{alg:genNextPoint}
-%    \hspace*{\algorithmicindent} \textbf{Input:} $ph = (\delta v, r, m)\in\R^2\times[0,1)\times \N, \, $\\
-%    \hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} $p_i\in\R^2, \, terrain\in\left(\R^2\right)^n$\\
-%    \hspace*{\algorithmicindent} \textbf{Output:} $p_{i+1}\in \{\bot\}\cup \R^2$
-%      \begin{algorithmic}[1]
-%      \Procedure{GenerateNextPoint}{$ph, p_i, terrain$}
-%      \State $min_a \gets$ \Call{CalculateMinAngle}{$ph, p_i, terrain$}
-%      \State $max_a \gets$ \Call{CalculateMaxAngle}{$ph, p_i, terrain$}
-%      \If{$min_a = \bot \lor max_a = \bot$}
-%        \State \Return $\bot$
-%      \EndIf
-%      \State $p_{i+1} \gets p_i + $ \Call{RotateRandom}{$\delta v, min_a, max_a$}
-%      \State \algorithmiccomment{rotate $\delta v$ by random angle in $[min_a, max_a]$}
-%      \State \Return $p_{i+1}$
-%      \EndProcedure
-%      \end{algorithmic}
-%    \end{algorithm}
-%  %\end{minipage}
-%  \end{figure}
-%}
-%\vspace{\belowdisplayskip}
 
 ## Calculating the anglular range
-\label{angleRange}
 The angular range in which generation is allowed is defined by a $min$ and $max$ angle which are determined using a bisection method.
-% More precisely, we iteratively determine these angles by trying different angles and checking wheter the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
-% The delta angle $\delta_a$ in beween tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
-This procedure is described in detail for determining $max$ in \hyperref[alg:maxAngleCalc]{Algorithm \ref{alg:maxAngleCalc}}.
-It is analogous for determining $min$. 
+More precisely, we iteratively determine these angles by trying different angles and checking wheter the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
+The delta angle $\delta_a$ in beween tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
 Determining $min$ and $max$ in an example case is illustrated in Figure \ref{pic:calculateAngleRange}.
-
-{
-  \centering
-  %\begin{minipage}{0.485\textwidth}
-  \begin{figure}[h]
-    \vspace{-\abovedisplayskip}
-    \begin{algorithm}[H]
-    \caption{Calculating the maximum angle}\label{alg:maxAngleCalc}
-    \hspace*{\algorithmicindent} \textbf{Input:} $ph = (\delta v, r, m)\in\R^2\times[0,1)\times \N, \, $\\
-    \hspace*{\algorithmicindent} \hphantom{\textbf{Input:}} $p_i\in\R^2, \, terrain\in\left(\R^2\right)^n$\\
-    \hspace*{\algorithmicindent} \textbf{Output:} $\alpha\in \{\bot\}\cup[-\pi r, \pi r)$
-      \begin{algorithmic}[1]
-      \Procedure{CalculateMaxAngle}{$ph, p_i, terrain$}
-      \State $c_{max} \gets 30; \quad \delta\alpha_{min} \gets 0.01$
-      \State $\alpha_{min} \gets -\pi r; \quad \alpha_{max} \gets \pi r$
-      \State $\delta\alpha \gets \alpha_{max}; \quad \alpha \gets \alpha_{max}; \quad c \gets 0$
-      \While{$(c < c_{max} \land \delta\alpha > \delta\alpha_{min}\land \alpha \leq \alpha_{max})$}
-      \State $next\gets p_i + $\Call{Rotate}{$\delta v, \alpha$}
-      \If{\Call{FulfillsConstraints}{$p_i, next, terrain$}}
-        \State $\delta\alpha \gets \frac{\delta\alpha}{2}$ \algorithmiccomment{lower step size}
-        \State $\alpha \gets \alpha + \delta\alpha$
-      \Else
-        \State $\alpha \gets \alpha - \delta\alpha$ \algorithmiccomment{take back last step}
-      \EndIf
-
-      \If{$\alpha \leq \alpha_{min}$} \algorithmiccomment{No $\alpha\in(\alpha_{min}, \alpha_{max}]$ found}
-        \State $\alpha \gets \alpha_{max}$
-        \State $\delta\alpha \gets \frac{\delta\alpha}{2}$ \algorithmiccomment{Try again with smaller step size}
-      \EndIf
-      \State $c \gets c + 1$
-      \EndWhile
-
-      \State \textbf{if} $c = c_{max}$ \textbf{then} \Return $\bot$ \algorithmiccomment{No viable $\alpha$ found}
-      %  \State \Return $\bot$
-      %\EndIf
-
-      \State \Return $\alpha - \delta\alpha$ \algorithmiccomment{Restore last viable $\alpha$}
-      \EndProcedure
-      \end{algorithmic}
-    \end{algorithm}
-  %\end{minipage}
-  \end{figure}
-}
-%\vspace{\belowdisplayskip}
-%\newpage
 
 \imagewithwidth{figures/CalculateAngleRange.pdf}{1.05\columnwidth}{pic:calculateAngleRange}{Calculating the range $[min, max]$ of angles in which the generation of a new point from the last point of the existing terrain and using a given terrain phase $(\delta v, r, m)$ is possible.}{}
 
