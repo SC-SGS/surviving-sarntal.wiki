@@ -25,7 +25,7 @@ The delta angle $\delta_a$ in between tried angles is halfed for every successfu
 
 Determining $min$ and $max$ in an example case is illustrated in the following:
 
-[CalculateAngleRange.pdf](uploads/55622058be92ee2c3e1bd1bac6e5d4ad/CalculateAngleRange.pdf)
+![AngleCalc](uploads/b74b8f56ecaa9dc445c19dbc786dbd74/AngleCalc.png)
 
 ## Retracing
 Although we check all constraints for every generated point, sometimes we cannot generate a new point from the existing terrain. 
@@ -33,7 +33,7 @@ Then, we need to retrace parts of the previously generated terrain.
 To do so, we remove a fixed number of points from the terrain. 
 After that, the generation continues normally. Retracing is illustrated in the following Figure.
 
-[Retrace.pdf](uploads/2688479205faad4dd1afceb57f618ec4/Retrace.pdf)
+![Retrace](uploads/499808223ffeda49860c26d4b1d644d2/Retrace.png)
 
 If we cannot regenerate all points that were removed before we retrace again, then we increment how many points need to be removed by a fixed number and retrace again.
 We also tried an exponentially increasing retrace count. 
