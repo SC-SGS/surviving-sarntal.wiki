@@ -4,6 +4,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -58,6 +59,8 @@ To generate a new point $p_{i+1}$ using the existing terrain up to point $p_i$ a
 Then, we generate a new point by adding $\delta v$ rotated to a random angle in the range $[min , max]$. 
 If the angular range $[min, max]$ is empty, no such point can be generated. 
 Therefore, we need to retrace some of the already generated points and try to generate the terrain starting from an earlier point.
+
+$$x_{test}$$
 
 ## Calculating the angular range
 The angular range in which generation is allowed is defined by a $min$ and $max$ angle which are determined using a bisection method.
