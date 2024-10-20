@@ -1,21 +1,6 @@
 ---
 title: Terrain
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -75,17 +60,17 @@ Therefore, we need to retrace some of the already generated points and try to ge
 The angular range in which generation is allowed is defined by a $min$ and $max$ angle which are determined using a bisection method.
 More precisely, we iteratively determine these angles by trying different angles and checking whether the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
 The delta angle $\delta_a$ in between tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
-Determining $min$ and $max$ in an example case is illustrated in Figure \ref{pic:calculateAngleRange}.
+Determining $min$ and $max$ in an example case is illustrated in the following:
 
-\imagewithwidth{figures/CalculateAngleRange.pdf}{1.05\columnwidth}{pic:calculateAngleRange}{Calculating the range $[min, max]$ of angles in which the generation of a new point from the last point of the existing terrain and using a given terrain phase $(\delta v, r, m)$ is possible.}{}
+TODO: figure
 
 ## Retracing
 Although we check all constraints for every generated point, sometimes we cannot generate a new point from the existing terrain. 
 Then, we need to retrace parts of the previously generated terrain.
 To do so, we remove a fixed number of points from the terrain. 
-After that, the generation continues normally. Retracing is illustrated in Figure \ref{pic:retrace}.
+After that, the generation continues normally. Retracing is illustrated in the following Figure.
 
-\imagewithwidth{figures/Retrace.pdf}{\columnwidth}{pic:retrace}{Trying to generate a new point with the current terrain phase $ph=(\delta v, r, m)$ when the constraints do not allow that. Results in retracing, that is removing of the last few generated points.}{}
+TODO: figure
 
 If we cannot regenerate all points that were removed before we retrace again, then we increment how many points need to be removed by a fixed number and retrace again.
 We also tried an exponentially increasing retrace count. 
@@ -94,76 +79,8 @@ However, that regularily lead to the entire ground being regenerated which took 
 # Contraints
 To determine the anglular range for generation and to verify that the newly generated point is appropriate, we formulate several constraints on the terrain.
 These constraints ensure that the terrain does not intersect with itself, that there are no too thin parts in the terrain, that it is navigatable by the hiker, and does not generate backwards.
-The problems that would arise in the terrain generation should these constraints be violated can be seen in Figure \ref{fig:constraints}.
-
-\begin{figure}[htbp]
-  \centering
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.97\linewidth]{figures/constraints/NoSelfPenetration.pdf}
-    \caption{No Selfpenetration}
-    \label{pic:noSelfPenetration}
-  \end{subfigure}%
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.97\linewidth]{figures/constraints/minimalBasepointDistance.pdf}
-    \caption{Minimal Basepoint Distance}
-    \label{pic:minimalBasepointDistance}
-  \end{subfigure}
-
-  \vspace{.5cm}
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.97\linewidth]{figures/constraints/MinimalBasepointAngle.pdf}
-    \caption{Minimal Basepoint Angle}
-    \label{pic:minimalBasepointAngle}
-  \end{subfigure}%
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.948\linewidth]{figures/constraints/TerrainJumpeable.pdf}
-    \caption{Terrain Jumpeable}
-    \label{pic:terrainJumpeable}
-  \end{subfigure}
-
-  \vspace{.5cm}
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.948\linewidth]{figures/constraints/HikerClearanceHeight.pdf}
-    \caption{Hiker Clearance (Height)}
-    \label{pic:hikerClearanceHeight}
-  \end{subfigure}%
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.948\linewidth]{figures/constraints/HikerClearanceWidth.pdf}
-    \caption{Hiker Clearance (Width)}
-    \label{pic:hikerClearanceWidth}
-  \end{subfigure}
-
-  \vspace{.5cm}
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.948\linewidth]{figures/constraints/MaximalOverhangWidth.pdf}
-    \caption{Maximal Overhang Width}
-    \label{pic:maximalOverhangWidth}
-  \end{subfigure}%
-  \begin{subfigure}{.5\linewidth}
-    \centering
-    \includegraphics[width=.96\linewidth]{figures/constraints/MinimalXPos.pdf}
-    \caption{Minimal x-Pos}
-    \label{pic:minimalXPos}
-  \end{subfigure}
-
-  \vspace{.3cm}
-  \begin{subfigure}{\linewidth}
-    \centering
-    \includegraphics[width=.6\linewidth]{figures/constraints/Legend.pdf}
-    %\caption{Legend}
-    \label{pic:constraintsLegend}
-  \end{subfigure}
-
-  \caption{Examples of terrains that could be generated if the constraints are ignored.}
-  \label{fig:constraints}
-\end{figure}
+The problems that would arise in the terrain generation should these constraints be violated can be seen here:
+TODO: figures
 
 # Representation
 
@@ -183,4 +100,4 @@ To improve performance, the ground is approximated by a polyline $T_{i,cd}$ for 
 $$\forall i\in\{0,1, \dots, n-1\}$$
 $$ T_{i, cd} = \left(H(t_i), H(t_i + res_{cd}), H(t_i + 2\cdot res_{cd}), \dots,H\left(t_i + \floor*{\frac{t_{i+1} - t_i}{res_{cd}} - 1}\cdot res_{cd}\right), H(t_{i+1})\right)$$
 
-This type of segmented representation is particulatrily useful for an efficient preselection of relevant terrain sections in the collision detection (see section \ref{sec:terrainCD}).
+This type of segmented representation is particulatrily useful for an efficient preselection of relevant terrain sections in the collision detection.
