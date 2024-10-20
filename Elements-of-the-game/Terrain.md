@@ -8,6 +8,7 @@ title: Terrain
 
 
 
+
 # Overview
 The terrain that the hiker walks on is randomly generated for every game. It is represented by 2D-Splines and is approximated by polylines for collision detection and rendering.
 
@@ -68,7 +69,7 @@ $$x_{test}$$
 ## Calculating the angular range
 The angular range in which generation is allowed is defined by a $min$ and $max$ angle which are determined using a bisection method.
 More precisely, we iteratively determine these angles by trying different angles and checking whether the terrain would fulfill the constraints if the new point was generated using the current angle and terrain phase. If so, we can try a larger angle in case of $max$ and a smaller angle in case of $min$.
-The delta angle $\delta_a$ in between tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle.
+The delta angle $\delta_a$ in between tried angles is halfed for every successful try. If $\delta_a$ gets small enough or we exceed a fixed limit of tries, we return the best previously found angle if one exists or that there is no suitable angle. $x_{test}$
 
 Determining $min$ and $max$ in an example case is illustrated in the following:
 
