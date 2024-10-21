@@ -8,12 +8,12 @@ There are two options to control the game, either via keyboard or via gamepad.
 
 The following pictures shows the keyboard controls.
 
-![keyboard_scheme_final.png](uploads/f5418a889563b916ec22dff84e318530/keyboard_scheme_final.png)
+![keyboard](uploads/159250a823f8c30404b9621fb8406ac1/keyboard.png)
 
 ## Gamepad
 
 The following picture shows how the game can be controlled via gamepad.
 
-## ![gamepad_scheme_final.png](uploads/318baafa0965718f85eb8e1836305188/gamepad_scheme_final.png)Implementation details
+![gamepad](uploads/b5b334814a7c9982c42ba31e50ecc475/gamepad.png)
 
 Further information on how the input is processed in the game logic can be found here: [Input Handler](The Game logic/InputHandler)
