@@ -50,15 +50,16 @@ For more details, see the game engineering evergreen [Fix Your Timestep](https:/
 
 ## What happend in a time step?
 
-In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.cpp?ref_type=heads#L47) of the physics engine, the physicists are called, performing the corresponding updates in the following order:
+In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.cpp?ref_type=heads#L47) of the physics engine, updates are executed in the following order:
 
-1. entities are spawned (items, rocks, mountain chunks)
-2. user inputs are processed
-3. entities are accelerated / Forces are calculated
-4. collisions are detected
-5. collisions are handled
-6. positions of entities are updated
-7. entities are destroyed if they go out of scope or are destructed in some other way
+1. **Spawning:** Items and rocks are spawned, the terrain generation thread is started or joined if necessary.
+2. **Event Processing:** User input events are mapped to state changes of the world and the hiker.
+3. **Accelerator:** (Gravitational) forces are applied to the entities.
+4. **Positioner:** The positions of entities are updated.
+5. **Collision Handling:** Collisions are detected and resolved. This step is performed multiple times to ensure the stability of the simulation.
+6. **Destructor:** An entity will be destroyed if it is out of scope or otherwise undergoes a process of destruction.
+
+![updateTimeStep](uploads/294539a5b05ba5ed17d68ac570da0838/updateTimeStep.png)
 
 ## Spawner
 
