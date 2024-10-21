@@ -15,7 +15,7 @@ The game loop is structured into three phases:
 2. processing the queued events -\> adapting the game state and game entities based on the player's input and in-game dynamics (handled in PhysicsEngine.cpp) ([detailed information on how the physics engine is composed](The%20Game%20logic/Physics%20Engine))
 3. rendering the game/ drawing the current game state on the screen (processed in Render.cpp) ([Renderer](Output))
 
-[gameLoop.pdf](uploads/591c2f801dac5b939170aedf084227c3/gameLoop.pdf)
+![gameLoop](uploads/70dc59542d747b670dd9617af86c5ef2/gameLoop.png)
 
 At the start of the game loop, input from the player, be it via keyboard or gamepad, is registered and passed to the physics engine.
 The physics engine progresses the simulation in one or more constant time steps between frames, thereby processing the collected input events.
