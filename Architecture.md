@@ -1,0 +1,1 @@
+This section describes the architecture of the game.
