@@ -48,7 +48,7 @@ If the physics are faster than the renderer, then the rendered state will at mos
 
 For more details, see the game engineering evergreen [Fix Your Timestep](https://web.archive.org/web/20130328024036/http://gafferongames.com/game-physics/fix-your-timestep/).
 
-## What happend in a time step?
+## What happens in a time step?
 
 In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.cpp?ref_type=heads#L47) of the physics engine, updates are executed in the following order:
 
