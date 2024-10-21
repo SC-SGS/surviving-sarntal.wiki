@@ -42,6 +42,8 @@ The following pages give more detailed insights about the underlying implementat
 
 [Physics simulation](Physics)
 
+[Visualisation and rendering](Output/Visualisation-and-rendering)
+
 [Output](Output)
 
 [Further technical aspects](Technical%20aspects)
