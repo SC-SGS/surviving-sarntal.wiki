@@ -63,7 +63,7 @@ In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/survi
 
 ## Spawner
 
-* generates new chunks of the mountain
+* generates new chunks of the terrain
 * spawns rocks and items randomly
 
 Detailed information about the spawning can be found here: [Spawning](The-Game-logic/Physics-Engine/Spawning)
