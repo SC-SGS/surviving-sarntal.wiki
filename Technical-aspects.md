@@ -35,5 +35,3 @@ int main()
     SPDLOG_DEBUG("Some debug message");
 }
 ```
-
-### Raylib
