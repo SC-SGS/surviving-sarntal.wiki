@@ -1,6 +1,7 @@
 ---
-title: Game Configuration
+title: Game configuration
 ---
+
 This page gives an overview over configurable aspects of the game.
 
 ## YAML Configuration
