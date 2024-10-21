@@ -5,3 +5,7 @@ This page aims to transparently present decisions that have been made in the cou
 ## Decision records
 
 [OOP vs. ECS](Implementation-and-Architecture-Decisions/OOP-vs.-ECS)
+
+[Physics Engine](Implementation-and-Architecture-Decisions/Physics-Engine)
+
+[Renderer](Implementation-and-Architecture-Decisions/Renderer---Rewrite-vs-New)
