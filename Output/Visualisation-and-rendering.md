@@ -44,7 +44,7 @@ The `MountainRenderer` class is responsible for rendering the mountain terrain, 
 
 The terrain rendering system loads and applies a repeating mountain texture, adjusting dynamically to camera view and terrain changes. The rendering logic involves determining the visible terrain area, checking for boundary or vertex updates, and recalculating the mesh if needed. The terrain is then rendered by applying the texture to the triangulated mesh.
 
-To generate the mountain surface, the class relies on the terrain's polyline representation. The Renderer can convert the ground points into a series of 2D coordinates, which are then passed to the `poly2tri` library [^2] for triangulation. This process creates a set of triangles that form the visual mesh of the mountain. The generated triangles are stored as vertex data, which are used to draw the mountain with the texture applied.
+To generate the mountain surface, the class relies on the terrain's polyline representation. The Renderer can convert the ground points into a series of 2D coordinates, which are then passed to the `poly2tri` library for triangulation. This process creates a set of triangles that form the visual mesh of the mountain. The generated triangles are stored as vertex data, which are used to draw the mountain with the texture applied.
 
 ### EntityRenderer
 
