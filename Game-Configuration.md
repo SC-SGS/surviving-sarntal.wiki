@@ -1,7 +1,7 @@
 ---
 title: Game Configuration
 ---
-This page aims to give an overview of the implementation of the game elements.
+This page gives an overview over configurable aspects of the game.
 
 ## YAML Configuration
 
