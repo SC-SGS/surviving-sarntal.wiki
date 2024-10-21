@@ -1,3 +1,6 @@
+---
+title: Game Configuration
+---
 ## Purpose
 
 This page aims to give an overview of the implementation of the game elements.
