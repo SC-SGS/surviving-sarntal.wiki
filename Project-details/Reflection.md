@@ -1,0 +1,1 @@
+This page aims to reflect the progress after having finished the bachelor's research project.
