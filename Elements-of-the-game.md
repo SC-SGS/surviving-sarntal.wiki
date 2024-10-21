@@ -4,7 +4,7 @@ This page aims to give an overview of the elements/entities occurring in the gam
 
 ## **Goal of the game**
 
-The aim of the game is to achieve the highest possible score by surviving as long as possible in the Sarntal.
+The objective of the game is for the player to achieve the highest possible score (measured as the vertical and horizontal distance)by surviving for the longest possible duration while climbing the terrain.
 
 ## **End of the game**
 
@@ -18,24 +18,26 @@ The player (a hiker) is controlled by the user of the game. The state of the pla
 
 The hiker has the following functionalities:
 
-* move to left/ right (MOVING state)
-* jump and double jump within 1,5 seconds after the first jump (IN_AIR state)
-* crouching (CROUCHING state)
-* collecting items, dropping items
+* move to left/ right
+* jump and double jump within 1,5 seconds after the first jump
+* crouching
+* collecting & using items, dropping items
 
 How to control the player is explained here: [Controls](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Controls).
 
 ## Monster/ Killbar
 
-The monster positioned at the left border of the screen continuously moves while trying to catch the player. Once the monster reaches the player, the player is killed and the game is over.
+In the current version of the game, the kill bar is represented by a Yeti figure.
+It is situated at the left edge of the screen and moves continuously while trying to catch the hiker. Once the monster reaches the player, the player is killed and the game is over.
 
 ## Items and inventory
 
 There are items spawning during the course of the game. There are three types of items that can help the player:
 
-* **Kaiserschmarrn:** After eating the delicious Kaiserschmarren, the player regains health points.
-* **Coin:** When the player collects a coin, the coin score is increased.
-* **Duck:** When the player collects a duck, a fun sound occurs.
+* **Kaiserschmarrn:** Eating the delicious Kaiserschmarrn will restore the hiker's health.
+* **Coin:** Collecting a coin increases the coin score and increases the speed of the hiker.
+* **Duck:** The duck provides a shield for a few seconds. As long as the hiker has the shield, they won't take damage from being hit by rocks.
+* **Rock bomb:** Using the rock bomb destroys all rocks that are currently in the air.
 
 The items collected by the player are stored in an inventory. The player can switch between the items in the inventory and use select them for use.
 
@@ -55,8 +57,4 @@ A detailed explanation of the mountain generation can be found here: [Mountain](
 
 ## Game score
 
-The further the player progresses in the game without being killed, the higher the score achieved.
-
-## Coin score
-
-There is a coin score showing the amount of coins the player has collected. When the hiker picks up a coin, the coin score is increased.
+The further the player progresses in the game without being killed, the higher the score achieved. The horizontal as well as the vertical distance is displayed.
