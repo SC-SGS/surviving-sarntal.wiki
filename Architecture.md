@@ -1,4 +1,4 @@
-This section describes the architecture of the game.
+This section describes the architecture of the game in detail.
 
 ## Architecture
 
@@ -22,7 +22,7 @@ Several core services are initiated within the `GameFactory` to manage resources
 - **AudioService:** Manages sound effects and background music. It interacts with the `ResourceManager` to load sound files and handle audio playback within the game.
 - **DifficultyService:** A singleton service that manages the difficulty progression during the gameplay.
 
-## subsection{Game Entities}
+## Game Entities
 
 Key in-game entities, such as the terrain, hiker, and inventory, are created and managed by the `GameFactory`.
 These entities interact with the world and with each other, providing the core gameplay functionality.
