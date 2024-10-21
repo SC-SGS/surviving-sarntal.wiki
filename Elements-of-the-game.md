@@ -39,6 +39,8 @@ There are items spawning during the course of the game. There are three types of
 * **Duck:** The duck provides a shield for a few seconds. As long as the hiker has the shield, they won't take damage from being hit by rocks.
 * **Rock bomb:** Using the rock bomb destroys all rocks that are currently in the air.
 
+![Untitled_design-36](uploads/4a532d05a5a73037c2913ea8170fb92c/Untitled_design-36.png)
+
 The items collected by the player are stored in an inventory. The player can switch between the items in the inventory and use select them for use.
 
 ## Rocks
