@@ -53,7 +53,7 @@ A detailed explanation of the rock physics can be found here: [Physics](Physics)
 
 During the game, the player has to climb over a mountain terrain.
 
-A detailed explanation of the mountain generation can be found here: [Mountain](elements-of-the-game/Mountain)
+A detailed explanation of the mountain generation can be found here: [Mountain](elements-of-the-game/Terrain)
 
 ## Game score
 
