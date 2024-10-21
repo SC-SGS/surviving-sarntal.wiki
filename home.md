@@ -9,7 +9,7 @@ Moreover, the player may collect items that give the hiker additional benefits l
 
 A group of five students (Björn Aheimer, Felix Röhr, Daniel Six, Aleksis Vezenkov and Anietta Weckauff) is currently working on the game as part of a bachelor's research project (BFP) at the University of Stuttgart.
 
-Further details about the project as well as a detailed description of the project goal can be found here: [Project details](Project%20details).
+Further details about the project as well as a detailed description of the project goal and a reflection about the progress of the project can be found here: [Project details](Project%20details).
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
