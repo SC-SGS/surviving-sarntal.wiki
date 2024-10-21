@@ -1,6 +1,6 @@
 This page gives an overview of the visual aspects and the rendering of the game.
 
-# Rendering Architecture
+## Rendering Architecture
 
 The rendering system of our game is managed by a central `Renderer` class, which oversees all aspects of drawing the game's graphical elements using the Raylib library. This includes not only rendering the world but also managing sub-renderers that handle specific parts of the visual output, such as entities, the terrain, and the Heads-Up Display (HUD) as shown in figure below.
 
