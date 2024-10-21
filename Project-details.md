@@ -6,7 +6,7 @@ This page aims to explain the goal of the project in more detail.
 
 The main challenge in a game like "Surviving Sarntal" is that user-interaction requires for real- time rendering and real-time physics. In this project, we address the second topic, i.e., real-time physics.
 
-Real-time simulations are only possible by drastically simplifying reality. To start with, "Sur- viving Sarntal" sets up a 2D world. Thus, the rocks that fall unto the terrain are modelled as simple rigid circles with different radius. The models for rock-rock and rock-terrain interaction are very simple, and include ad-hoc solutions, such us capping the velocities to a certain value. Currently the physics system is coupled to the frame rate. In fact, the time step is the inverse of the frame rate. As a result, the physics implementation is subject to the frame-rate, which prevents from choosing the time step freely and compromises the modelling.
+Real-time simulations are only possible by drastically simplifying reality. To start with, "Surviving Sarntal" sets up a 2D world. Thus, the rocks that fall unto the terrain are modelled as simple rigid circles with different radius. The models for rock-rock and rock-terrain interaction are very simple, and include ad-hoc solutions, such us capping the velocities to a certain value. Currently the physics system is coupled to the frame rate. In fact, the time step is the inverse of the frame rate. As a result, the physics implementation is subject to the frame-rate, which prevents from choosing the time step freely and compromises the modelling.
 
 ### Goal
 
