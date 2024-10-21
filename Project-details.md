@@ -94,3 +94,9 @@ What do we have to do to achieve our vision?
 * any further features
 * caves, interactive terrain (quicksand, ice)
 * increasing difficulty of terrain (with different visuals, snow, ice, fire)
+
+## Reflection and Conclusion
+
+After finishing the project, we reflected on how much the game developed and changed in the course of the bachelor's research project.
+
+A detailed conclusion can be found here: (Conclusion and Reflection)[Project-details/Reflection].
