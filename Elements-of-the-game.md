@@ -49,11 +49,11 @@ There are different rock spawning phases depending on how far the player has adv
 
 A detailed explanation of the rock physics can be found here: [Physics](Physics).
 
-## Mountain
+## Terrain
 
 During the game, the player has to climb over a mountain terrain.
 
-A detailed explanation of the mountain generation can be found here: [Mountain](elements-of-the-game/Terrain)
+A detailed explanation of the terrain generation can be found here: [Terrain](elements-of-the-game/Terrain)
 
 ## Game score
 
