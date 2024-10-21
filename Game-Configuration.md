@@ -2,6 +2,7 @@
 title: Game configuration
 ---
 
+
 This page gives an overview over configurable aspects of the game.
 
 ## YAML Configuration
@@ -45,3 +46,28 @@ itemName:
 * `useOnPickUp` determines if the item is used automatically once it has been picked up.
 * `dropOnUse` determines if the item should be removed from the inventory once the item has been used.
 * `spawn-weight` determines the weight that will be considered when items are being spawned. See Spawning Items for more information.
+
+### How to add a new Item?
+
+1. Add the item information to the configuration (see how the others are done for examples).
+1. Add the new item type to the ItemType enum with the correct item id (located in `Item.hpp`).
+1. Make sure the item can be constructed if the new type is given to the Item constructor (see `Item.cpp`).
+1. Add the desired functionality and effects to the world in `World.cpp`
+
+
+## How to add a new sound or texture?
+
+In order to add a new sound/texture you will need to do the following.
+
+1. Add the new sound as a .wav ot .mp3 file to the `assets/audio` directory.
+1. Add the sound to the configuration under `sound-effects` as `sound-name: "../assets/audio/yourNewSound.wav"`
+
+After these steps you can use the new sound by calling the playSound method with the `sound-name` as parameter.
+
+## How to add a new game constant?
+
+If you want to add a new constant to use in the code base you will need to do the following steps.
+
+1. Add the constant to the configuration in the correct place.
+1. Add the new constant to the correct struct in `GameProperties.hpp`.
+1. Add the new constant to the correct struct converter in `YamlConversion.hpp`.
