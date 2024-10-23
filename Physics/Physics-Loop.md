@@ -65,8 +65,6 @@ In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/survi
 5. **Collision Handling:** Collisions are detected and resolved. This step is performed multiple times to ensure the stability of the simulation.
 6. **Destructor:** An entity will be destroyed if it is out of scope or otherwise undergoes a process of destruction.
 
-![updateTimeStep](uploads/294539a5b05ba5ed17d68ac570da0838/updateTimeStep.png)
-
 ![loop](uploads/04c504017752085da6f580e0f02058f3/loop.png)
 
 ## Spawner
