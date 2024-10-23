@@ -111,4 +111,4 @@ Note: The inputs are gathered once per frame, since the raylib library used for 
 
 
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;$\rightarrow$ See how entities are spawned [here](Physics/Spawning%20and%20Destruction).
+<div style="text-align: right">$\rightarrow$ See how entities are spawned [here](Physics/Spawning%20and%20Destruction).</div>
