@@ -39,12 +39,9 @@ The polygon is split into counter clockwise triangles $OV_iV_{i+1}$ with the cen
 These triangles are subdivided into right triangles. For the inertia, the following holds:
 
 $$
-  I &= \sum_{i=0}^{\#vertices-1} I(OV_{i}V_{i+1 \mod \#vertices})
-$$
-$$ 
-  I(OV_{i}V_{i+1}) &= \alpha_{OV_{i}H_i}\cdot I(OV_{i}H_i) + \alpha_{OH_iV_{i+1}}\cdot I(OH_iV_{i+1}) \nonumber\\
-  &= \rho \cdot \Bigg(\alpha_{OV_{i}H_i}\cdot \left(\frac{h_iw_{1,i}^3}{4} + \frac{h_i^3w_{1,i}}{12}\right) \nonumber\\
-  &\phantom{= }+ \alpha_{OH_iV_{i+1}}\cdot \left(\frac{h_iw_{2,i}^3}{4} + \frac{h_i^3w_{2,i}}{12}\right)\Bigg)
+  I = \sum_{i=0}^{\#vertices-1} I(OV_{i}V_{i+1 \mod \#vertices})
+  I(OV_{i}V_{i+1}) = \alpha_{OV_{i}H_i}\cdot I(OV_{i}H_i) + \alpha_{OH_iV_{i+1}}\cdot I(OH_iV_{i+1})\\
+  = \rho \cdot \Bigg(\alpha_{OV_{i}H_i}\cdot \left(\frac{h_iw_{1,i}^3}{4} + \frac{h_i^3w_{1,i}}{12}\right) + \alpha_{OH_iV_{i+1}}\cdot \left(\frac{h_iw_{2,i}^3}{4} + \frac{h_i^3w_{2,i}}{12}\right)\Bigg)
 $$
 
 $\alpha$ is 1 if a triangle is counter clockwise and -1 otherwise.
