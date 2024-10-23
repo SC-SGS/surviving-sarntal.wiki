@@ -1,11 +1,10 @@
 [Back to home page](Home)
 
-### User Guide
-
-**Getting started**
+<details>
+<summary>### User Guide</summary>
 
 <details>
-<summary>Test</summary>
+<summary>&emsp;**Getting started**</summary>
 
 &emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
 
@@ -13,7 +12,7 @@
 
 &emsp;[Elements of the game](Elements%20of%20the%20game)
 </details>
-
+</details>
 ### Developer Guide
 
 **Implementation Details**
