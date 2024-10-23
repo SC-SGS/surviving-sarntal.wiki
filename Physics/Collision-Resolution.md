@@ -36,7 +36,7 @@ $$
 Finally, the impulse is applied to both the incident and the reference polygon.
 The formula for the magnitude $j$ of the impulse has been derived by [Baraff](http://graphics.cs.cmu.edu/courses/15-869-F08/lec/14/notesg.pdf):
 $$
-  j = \frac{-(1 + \gamma)\left<\vec{n},\vec{v_{rel}}\right>}{\Theta_{inc} + \Theta_{ref}}\label{eq:scary}
+  j = \frac{-(1 + \gamma)\left<\vec{n},\vec{v_{rel}}\right>}{\Theta_{inc} + \Theta_{ref}}
 $$
 with 
 $$
