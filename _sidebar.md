@@ -5,7 +5,7 @@
 
 <details>
 <summary>&emsp;<b>Getting started</b></summary>
-&emsp;&emsp;&emsp;<i>[Installing and running the game]</i>(Installing%20and%20running%20the%20game)<br>
+&emsp;&emsp;&emsp;<i>[Installing and running the game](Installing%20and%20running%20the%20game)</i><br>
 &emsp;&emsp;&emsp;<i>[Controls](Controls)</i><br>
 &emsp;&emsp;&emsp;<i>[Elements of the game](Elements%20of%20the%20game)</i>
 </details>
