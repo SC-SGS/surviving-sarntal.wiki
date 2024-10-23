@@ -11,24 +11,19 @@
 </details>
 </details>
 
-### Developer Guide
+<details>
+<summary><strong>Developer Guide</strong></summary>
+<details>
+<summary>&emsp;<b>Implementation Details</b></summary>
+&emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
+&emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
+&emsp;&emsp;&emsp;[Output](Output)<br>
+&emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
+</details>
+<details>
+<summary>&emsp;<b>Contributing to the Game</b></summary>
+&emsp;&emsp;&emsp;[Dev Ops](DevOps)<br>
+&emsp;&emsp;&emsp;[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
+</details>
+</details>
 
-**Implementation Details**
-
-[The Game logic](The%20Game%20logic)
-
-[Game elements implementation](Game%20elements%20implementation)
-
-[Project architecture](Project%20architecture)
-
-[Physics simulation](Physics)
-
-[Output](Output)
-
-[Further technical aspects](Technical%20aspects)
-
-**Game development process**
-
-[Dev Ops](DevOps)
-
-[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
