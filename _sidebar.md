@@ -32,8 +32,8 @@
 </details>
 <details>
 <summary>&emsp;<b>[Physics](Physics)</b></summary>
-&emsp;&emsp;&emsp;<i>[Physics Loop](Elements%20of%20the%20game/Terrain/Constraints)</i><br>
-&emsp;&emsp;&emsp;<i>[Spawning and Destruction](Elements%20of%20the%20game/Terrain/Generation)</i><br>
+&emsp;&emsp;&emsp;<i>[Physics Loop](Physics/Physics%20Loop)</i><br>
+&emsp;&emsp;&emsp;<i>[Spawning and Destruction](Physics/Spawning%20and%20Destruction)</i><br>
 &emsp;&emsp;&emsp;<i>[Dynamic Properties](Elements%20of%20the%20game/Terrain/Representation)</i><br>
 &emsp;&emsp;&emsp;<i>[Movement Equations](Elements%20of%20the%20game/Terrain/Structure)</i><br>
 &emsp;&emsp;&emsp;<i>[Collision Detection](Elements%20of%20the%20game/Terrain/Structure)</i><br>
