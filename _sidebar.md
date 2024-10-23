@@ -30,8 +30,16 @@
 </details>
 <details>
 <summary>&emsp;<b>Contributing to the Game</b></summary>
-&emsp;&emsp;&emsp;[Dev Ops](DevOps)<br>
+&emsp;&emsp;
 &emsp;&emsp;&emsp;[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
 </details>
+<summary>&emsp;<b>[Libraries](Libraries)</b></summary>
+&emsp;&emsp;&emsp;[Spdlog](Libraries/Spdlog)<br>
+&emsp;&emsp;&emsp;[Raylib](TODO)<br>
+&emsp;&emsp;&emsp;[Poly2Tri](TODO)<br>
+&emsp;&emsp;&emsp;[Yaml-cpp](TODO)<br>
+&emsp;&emsp;&emsp;[Googletest](TODO)
+</details>
+&emsp;[<b>Dev Ops</b>](DevOps)<br>
 </details>
 
