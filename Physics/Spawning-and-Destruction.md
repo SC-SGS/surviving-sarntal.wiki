@@ -61,4 +61,6 @@ On the right, the blue triangle $OV_iH_i$ is clockwise and thus, its inertia has
 
 At the end of a physics update, rocks that have left the scope of the world or hit the hiker are destroyed and removed.
 Similarly, old biomes are destructed.
-This garbage collection ensures a consistent performance no matter how long the game runs.  
+This garbage collection ensures a consistent performance no matter how long the game runs.
+
+## $\rightarrow$ Check out the dynamic properties of polygons [here](Physics/Dynamic-Properties).
