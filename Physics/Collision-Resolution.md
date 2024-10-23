@@ -43,7 +43,7 @@ $$
   \Theta = \frac{1}{m} + \left<\vec{n},\left(\frac{1}{I}((\vec{c} - \vec{x})\times \vec{n})\right)\times (\vec{c} - \vec{x})\right>
 $$
 $\gamma \in [0, 1]$ is the coefficient of restitution.
-Intuitively, it describes how much of the impulse is preserved and how \glqq bouncy\grqq{} a collision is.
+Intuitively, it describes how much of the impulse is preserved and how \`bouncy` a collision is.
 The resulting impulse is applied as a surface force $-j\vec{n}$ for the reference polygon and $j\vec{n}$ for the incident polygon at the contact point $\vec{c}$.
 This force also generates a torque (see equation \ref{eq:forceToTorque}).
 The polygon experiences an instantaneous change in linear and angular momentum.
