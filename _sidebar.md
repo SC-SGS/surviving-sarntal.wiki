@@ -17,6 +17,10 @@
 <summary>&emsp;<b>Implementation Details</b></summary>
 &emsp;&emsp;&emsp;[Architecture](Architecture)<br>
 &emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
+<details>
+<summary>&emsp;&emsp;<i>[Terrain](Terrain)</i></summary>
+
+</details>
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
