@@ -34,7 +34,7 @@ This concept is called _warm starting_.
 Moreover, we use _swept axis-aligned bounding boxes_ (swept AABBs).
 The rather expensive SAT algorithm is not executed when the swept AABBs do not collide.
 In addition to increasing performance, the use of swept AABBs also increases accuracy.
-If a potential collision is signalled by the AABB check, the last simulation step is substepped if the rocks are \glqq fast\grqq{}, i.e. the following holds for the two velocities $\vec{v_1} = \vec{P_1}/m_1$ and $\vec{v_2} =  \vec{P_2}/m_2$:
+If a potential collision is signalled by the AABB check, the last simulation step is substepped if the rocks are \`fast`, i.e. the following holds for the two velocities $\vec{v_1} = \vec{P_1}/m_1$ and $\vec{v_2} =  \vec{P_2}/m_2$:
 $$
   \norm{\vec{v_1}} + \norm{\vec{v_2}} > \frac{\text{minPolySize}}{2\delta t} 
 $$
