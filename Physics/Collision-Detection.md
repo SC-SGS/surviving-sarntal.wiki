@@ -43,6 +43,7 @@ In order to ensure efficient access, the swept AABB is calculated and stored dur
 Furthermore, to allow local substepping via interpolation, the last position $\vec{x}^{t-1}$ and rotation angle $\theta^{t-1}$ are kept as attributes.
 
 ![aabb](uploads/85e0e2fbd91edb76666a7e1f350d6c36/aabb.png)
+
 Figure: Swept AABBs increase accuracy. Potential collisions can be detected even if the objects are not currently colliding.
 
 # The Terrain
