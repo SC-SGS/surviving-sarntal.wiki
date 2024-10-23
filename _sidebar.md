@@ -42,5 +42,6 @@
 &emsp;&emsp;&emsp;[Googletest](TODO)
 </details>
 &emsp;&emsp;<b>[Dev Ops](DevOps)</b><br>
+&emsp;&emsp;<b>[Game Configuration](Game%20configuration)<b><br>
 </details>
 
