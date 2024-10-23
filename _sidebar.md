@@ -4,7 +4,7 @@
 <summary><strong>User Guide</strong></summary>
 
 <details>
-&emsp;<summary>**Getting started**</summary>
+<summary>&emsp;**Getting started**</summary>
 
 &emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
 
@@ -13,6 +13,7 @@
 &emsp;[Elements of the game](Elements%20of%20the%20game)
 </details>
 </details>
+
 ### Developer Guide
 
 **Implementation Details**
