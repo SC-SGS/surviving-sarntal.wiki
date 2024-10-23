@@ -24,7 +24,7 @@ Our current GitLab Runner is hosted on an IONOS VServer, offering 1GB of RAM and
 
 We have established some code guidelines that are statically checked with clang-format and clang-tidy.
 While clang-format is mostly based on the LLVM template, the clang-tidy file is custom.
-It contains numerous checks, most notable for casing:
+It contains numerous checks, most notably for casing:
 
 ```
 CheckOptions:
