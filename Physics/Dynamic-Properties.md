@@ -5,3 +5,5 @@ The coordinates of the vertices are stored as body space vertices $\vec{v_i} \in
 To obtain world space coordinates $\vec{p_i}$ of the vertices, rotation and translation are applied to the body space vertices. 
 As the world space vertices are queried often, it has proven beneficial for performance to store the list of world space coordinates of the vertices as a polygon attribute that is recalculated whenever it is moved. 
 Furthermore, polygons have a linear momentum $\vec{P} \in \R^{2}$ and an angular momentum $L \in \R$.
+
+## $\rightarrow$ Learn about the movement equations [here](Physics/Movement-Equations).
