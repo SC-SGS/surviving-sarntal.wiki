@@ -1,9 +1,12 @@
+---
+title: Physics Loop
+---
 ## Purpose
 
 All changes to the state of the game world are performed by the [PhysicsEngine](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.hpp?ref_type=heads), or more precisely, by the ["physicists"](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/tree/main/src/physics/physicists?ref_type=heads) it employs. These physicists each have their dedicated role in the physics pipeline which we will explain in the following. 
 Furthermore, we will dive into the realm of rigid body physics and cover the theoretical foundations to our physics simulation.
 
-## Physics and Frame Rate
+## Decoupling Physics and Frame Rate
 
 Not to be confused with the main loop, the physics loop runs "independent" from the main loop, thereby implementing the requirement of the physics simulation not being coupled to the frame rate. Decoupling physics from the frame rate is an important task in our mission to make the physics more realistic and creating a valuable user experience for the player. The usefulness of this requirement becomes particularly evident in two cases:
 
