@@ -18,7 +18,7 @@
 &emsp;&emsp;&emsp;[Architecture](Architecture)<br>
 &emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
 <details>
-<summary>&emsp;&emsp;<i>[Terrain](Terrain)</i></summary>
+<summary>&emsp;&emsp;<i>[Terrain](Elements%20of%20the%20game/Terrain)</i></summary>
 
 </details>
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
