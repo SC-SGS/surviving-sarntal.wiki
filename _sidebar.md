@@ -1,10 +1,10 @@
 [Back to home page](Home)
 
 <details>
-<summary><strong><span style="color:red;">User Guide</span></strong></summary>
+<summary><strong>User Guide</strong></summary>
 
-<details>
-<summary>&emsp;**Getting started**</summary>
+&emsp;<details>
+<summary>**Getting started**</summary>
 
 &emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
 
