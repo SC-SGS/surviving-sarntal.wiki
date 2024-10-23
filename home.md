@@ -15,44 +15,12 @@ This wiki serves as documentation during the further development of the game and
 
 # User Guide
 
-The following two sections aim to give potential players of the game an overview of how to start, control and play the game.
-
-## Getting started
-
-The following page explains how to start the game: [Installing and running the game](Installing%20and%20running%20the%20game)
-
-How to control the game is explained here: [Input and Controls](Controls)
-
-## The game 'Surviving Sarntal'
-
-The following pages give an overview of the game itself and its functionalities: [Elements of the game](Elements%20of%20the%20game)
+The user guide aims to give potential players of the game an overview of how to start, control and play the game.
+Most notably, it contains a page on [how to start the game](Installing%20and%20running%20the%20game)
+How to control the game is explained [here](Controls).
 
 # Developer Guide
 
-The following sections are aimed at developers and people who want to find out about the implementation and architecture of the game. The sections include detailed implementation information as well as guides for developers on how to change/ add functionality to the game. Furthermore, it gives an overview of the development process from a technical perspective.
-
-## Implementation Details
-
-The following pages give more detailed insights about the underlying implementation of the game.
-
-[Game architecture](Architecture)
-
-[The Game logic](The%20Game%20logic)
-
-[Game configuration](Game-Configuration)
-
-[Physics simulation](Physics)
-
-[Visualisation and rendering](Output/Visualisation-and-rendering)
-
-[Output](Output)
-
-[Further technical aspects](Technical%20aspects)
-
-## Game development process
-
-The following pages describe software engineering aspects as well as important aspects of the development process.
-
-[Dev Ops](DevOps)
-
-[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
+The developer guide is meant for any developer wanting to learn more about our implementation and architecture and potentially contribute to our game. 
+The sections include detailed implementation information as well as guides for developers on how to change/ add functionality to the game. Furthermore, it gives an overview of the development process from a technical perspective.
+It's best to start with the [architecture](Architecture).
