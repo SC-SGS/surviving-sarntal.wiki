@@ -23,14 +23,17 @@
 </details>
 </details>
 <details>
-<summary>&emsp;<b>Implementation Details</b></summary>
-&emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
-<summary>&emsp;&emsp;<i>[Terrain](Elements%20of%20the%20game/Terrain)</i></summary>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Constraints](Elements%20of%20the%20game/Terrain/Constraints)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Generation](Elements%20of%20the%20game/Terrain/Generation)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Representation](Elements%20of%20the%20game/Terrain/Representation)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Structure](Elements%20of%20the%20game/Terrain/Structure)
+<summary>&emsp;<i>[Terrain](Elements%20of%20the%20game/Terrain)</i></summary>
+&emsp;&emsp;&emsp;[Constraints](Elements%20of%20the%20game/Terrain/Constraints)<br>
+&emsp;&emsp;&emsp;[Generation](Elements%20of%20the%20game/Terrain/Generation)<br>
+&emsp;&emsp;&emsp;[Representation](Elements%20of%20the%20game/Terrain/Representation)<br>
+&emsp;&emsp;&emsp;[Structure](Elements%20of%20the%20game/Terrain/Structure)
 </details>
+<details>
+<summary>&emsp;<b>Implementation Details</b></summary>
+
+&emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
+
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
