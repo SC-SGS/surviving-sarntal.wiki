@@ -43,7 +43,6 @@
 &emsp;&emsp;&emsp;<i>[Renderer](Output/Visualisation-and-rendering)</i><br>
 </details>
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
-</details>
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;<i>[Spdlog](Libraries/Spdlog)</i><br>
