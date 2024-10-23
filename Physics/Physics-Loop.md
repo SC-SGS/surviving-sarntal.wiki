@@ -109,3 +109,6 @@ Note: The inputs are gathered once per frame, since the raylib library used for 
 * destructs items and rocks when they fall behind the world border, so that they are no longer visible
 * destructs mountain that is no longer visible
 
+
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;$\rightarrow$ See how entities are spawned [here](Physics/Spawning%20and%20Destruction).
