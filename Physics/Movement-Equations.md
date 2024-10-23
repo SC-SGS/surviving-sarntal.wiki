@@ -2,23 +2,23 @@ Our physics engine is based on impulses and momentum as proposed by [Baraff](htt
 Since our game is two-dimensional, we are able to reduce his movement equations and receive the following system of partial differential equations:
 
 $$
-  \frac{\textbf{d}}{\textbf{d}{t}} 
+  \frac{\textbf{d}}{\textbf{d}t} 
   \left(
-    \begin{array}{c}
-      \vec{x}(t)\\
-      \vec{P}(t)\\
+    \begin{pmatrix}
+      \overrightarrow{x}(t)\\
+      \overrightarrow{P}(t)\\
       \theta(t)\\
       L(t)
-    \end{array}
+    \end{pmatrix}
   \right)
   =
   \left(
-    \begin{array}{c}
-      {\vec{P}(t)}/{m}\\
-      \vec{F}(t)\\
-      L(t)/I\\
+    \begin{pmatrix}
+      \frac{\overrightarrow{P}(t)}{m}\\
+      \overrightarrow{F}(t)\\
+      \frac{L(t)}{I}\\
       \tau(t)
-    \end{array}
+    \end{pmatrix}
   \right)
 $$
  
