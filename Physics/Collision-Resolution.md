@@ -6,7 +6,7 @@ Additionally, appropriate reactive impulses are applied.
 In addition to transferring the world back to a valid state, displacement serves the purpose of approximating the first point of contact between two objects.
 Only there, impulses can be applied accurately.
 Once a collision occurs, the colliding polygons are moved apart by the collision depth $\Delta$ along the collision normal.
-We weigh the displacement by mass to increase stability (c.f. [Wheeler](https://timallanwheeler.com/blog/2024/08/01/2d-collision-detection-and-resolution/).
+We weigh the displacement by mass to increase stability (c.f. [Wheeler](https://timallanwheeler.com/blog/2024/08/01/2d-collision-detection-and-resolution/)).
 $$
   \vec{x}_{ref}^{\,+} = \vec{x}_{ref}^{\,-} + \Delta \cdot \frac{m_{ref}}{m_{ref} + m_{inc}} \cdot (1+\epsilon)\\
   \vec{x}_{inc}^{\,+} = \vec{x}_{inc}^{\,-} + \Delta \cdot \frac{m_{inc}}{m_{ref} + m_{inc}} \cdot (1+\epsilon)
@@ -50,5 +50,6 @@ The polygon experiences an instantaneous change in linear and angular momentum.
 
 For terrain collisions, impulse and displacement are evidently only applied to the polygon and not on the terrain triangles which are static.
 
+![res](uploads/86cf99849169c317ae2494084ee0638f/res.png)
 
 Figure: On the left, the polygons have been displaced to their first point of collision. $\vec{v}_{rel}^{\,-}$ is opposed to $\vec{n}$. The right side shows how the collision is resolved by applying impulses $\pm j\vec{n}$, so that $\vec{v}_{rel}^{\,+}$ is no longer opposed to $\vec{n}$.
