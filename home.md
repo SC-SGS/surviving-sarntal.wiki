@@ -13,14 +13,18 @@ Further details about the project as well as a detailed description of the proje
 
 This wiki serves as documentation during the further development of the game and includes information about the functionality, technical aspects, development decisions and theoretical background.
 
-# User Guide
+## User Guide
 
 The user guide aims to give potential players of the game an overview of how to start, control and play the game.
 Most notably, it contains a page on [how to start the game](Installing%20and%20running%20the%20game)
 How to control the game is explained [here](Controls).
 
-# Developer Guide
+## Developer Guide
 
 The developer guide is meant for any developer wanting to learn more about our implementation and architecture and potentially contribute to our game. 
 The sections include detailed implementation information as well as guides for developers on how to change/ add functionality to the game. Furthermore, it gives an overview of the development process from a technical perspective.
 It's best to start with the [architecture](Architecture).
+
+## Report 
+
+You can find a complete overview of the project in one coherent file in our [report](uploads/edb4cf8c9d57d290f79c31eb1a72fb59/Surviving-Sarntal_Report.pdf)
