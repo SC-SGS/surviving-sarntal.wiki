@@ -36,7 +36,7 @@ This modular structure enables the development team to build complex systems in 
 ## Conclusion
 
 The original Surviving Sarntal was developed during the Ferienakademie 2023 as a proof of concept under heavy time constraints, hence it suffered from issues with code maintainability, extensibility, and readability.
-Therefore, we adapted the game from the flecs ECS framework \cite{flecs_library} to OOP, which required significant refactoring, including redesigning the game loop.
+Therefore, we adapted the game from the [flecs](https://github.com/SanderMertens/flecs) ECS framework to OOP, which required significant refactoring, including redesigning the game loop.
 Nonetheless, the new architecture, while less performant, is now far more modular and maintainable, easing future development.
 
 Designing our own physics engine was another pivotal aspect of the rework. 
