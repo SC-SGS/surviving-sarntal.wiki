@@ -22,6 +22,7 @@
 &emsp;&emsp;&emsp;&emsp;[Renderer](Implementation-and-Architecture-Decisions/Renderer---Rewrite-vs-New)<br>
 </details>
 </details>
+&emsp;&emsp;<b>[Game Loop](Game%20Loop)</b><br>
 <details>
 <summary>&emsp;<b>[Terrain](Elements%20of%20the%20game/Terrain)</b></summary>
 &emsp;&emsp;&emsp;<i>[Constraints](Elements%20of%20the%20game/Terrain/Constraints)</i><br>
