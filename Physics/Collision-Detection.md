@@ -26,3 +26,5 @@ $$P_{T,e} = (p_{min}, T_{min, cd}, T_{min + 1, cd}, \dots, T_{max, cd}, p_{max},
 The process of creating such a polygon for both normal terrain and in case of overhangs is illustrated in the following figure.
 
 ![TerrainPoly](uploads/951413a851b33dcd47c3535cb16afdf8/TerrainPoly.png)
+
+## $\rightarrow$ See how collisions are resolved [here](Physics/Collision-Resolution).
