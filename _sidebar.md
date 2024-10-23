@@ -39,11 +39,11 @@
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
-&emsp;&emsp;&emsp;[Spdlog](Libraries/Spdlog)<br>
-&emsp;&emsp;&emsp;[Raylib](TODO)<br>
-&emsp;&emsp;&emsp;[Poly2Tri](TODO)<br>
-&emsp;&emsp;&emsp;[Yaml-cpp](TODO)<br>
-&emsp;&emsp;&emsp;[Googletest](TODO)
+&emsp;&emsp;&emsp;<i>[Spdlog](Libraries/Spdlog)</i><br>
+&emsp;&emsp;&emsp;<i>[Raylib](TODO)</i><br>
+&emsp;&emsp;&emsp;<i>[Poly2Tri](TODO)</i><br>
+&emsp;&emsp;&emsp;<i>[Yaml-cpp](TODO)</i><br>
+&emsp;&emsp;&emsp;<i>[Googletest](TODO)</i>
 </details>
 &emsp;&emsp;<b>[Dev Ops](DevOps)</b><br>
 &emsp;&emsp;<b>[Game Configuration](Game%20configuration)<b><br>
