@@ -30,18 +30,12 @@
 &emsp;&emsp;&emsp;<i>[Structure](Elements%20of%20the%20game/Terrain/Structure)</i>
 </details>
 <details>
-<summary>&emsp;<b>Implementation Details</b></summary>
-
-&emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
-
-&emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
-</details>
-<details>
 <summary>&emsp;<b>[Output](Output)</b></summary>
 &emsp;&emsp;&emsp;<i>[Audio Service](Output/AudioService)</i><br>
 &emsp;&emsp;&emsp;<i>[Haptics Service](Output/HapticsService)</i><br>
 &emsp;&emsp;&emsp;<i>[Renderer](Output/Visualisation-and-rendering)</i><br>
 </details>
+&emsp;&emsp;<b>[Input](The%20Game%20logic/InputHandler)</b><br>
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;<i>[Spdlog](Libraries/Spdlog)</i><br>
