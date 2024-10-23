@@ -1,6 +1,26 @@
 # Overview
 
+After the entities have been moved to their new positions, non-penetration constraints may be violated.
+Therefore, we check for each rock whether it collides with the player, the terrain or any of the other rocks and resolve it.
+Because only pairwise collisions are considered and to ensure stability, this loop is repeated until no collisions occur anymore.
+We do however, allow the simulation to stop after a maximum number of resolution steps.
+This coincides with our design choice of prioritizing performance over accuracy. 
+
 # Separating Axis Theorem
+
+There are many options for collision detection between convex polygons, such as the Gilbert-Johnnson-Keerthi algorithm (GJK), Minkowski Portal Refinement (MPR) and different variations of the separating axis theorem (SAT).
+For the sake of simplicity and efficiency, we chose an SAT based approach.
+The SAT states that two convex polygons do not collide if and only if there exists a separating axis.
+If a separating axis exists, a separating axis can be found that is parallel to one of the polygons' edges.
+The figure below demonstrates this with an example.
+Our implementation of the SAT roughly follows the algorithms outlined by [Wheeler](https://timallanwheeler.com/blog/2024/08/01/2d-collision-detection-and-resolution/).
+Separating axes are found by projecting all vertices of both polygons on all edge normals.
+If a separating axis is found, the algorithm instantly returns.
+Otherwise, if none of the edges constitutes a separating axis, the edge with the smallest overlap of the projections is returned.
+This edge is called the reference edge and the corresponding polygon is called _reference polygon_.
+The other polygon is the _incident polygon_.
+
+![sat](uploads/ec699d7d7017d2109e883d5ee7217e7a/sat.png)
 
 # Optimizations
 
