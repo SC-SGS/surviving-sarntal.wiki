@@ -19,7 +19,10 @@
 &emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
 <details>
 <summary>&emsp;&emsp;<i>[Terrain](Elements%20of%20the%20game/Terrain)</i></summary>
-
+&emsp;&emsp;&emsp;&emsp;&emsp;[Constraints](Elements%20of%20the%20game/Terrain/Constraints)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;[Generation](Elements%20of%20the%20game/Terrain/Generation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;[Representation](Elements%20of%20the%20game/Terrain/Representation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;[Structure](Elements%20of%20the%20game/Terrain/Structure)
 </details>
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
