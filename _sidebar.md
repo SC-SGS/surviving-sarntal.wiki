@@ -14,9 +14,13 @@
 <details>
 <summary><strong>Developer Guide</strong></summary>
 <details>
-<summary>&emsp;[Architecture](Architecture)<br></summary>
-&emsp;&emsp;&emsp;[Decision Records](Implementation%20and%20Architecture%20Decisions)
-
+<summary>&emsp;<b>[Architecture](Architecture)</b></summary>
+<details>
+<summary>&emsp;&emsp;<i>[Decision Records](Implementation%20and%20Architecture%20Decisions)</i></summary>
+&emsp;&emsp;&emsp;&emsp;&emsp;[OOP vs. ECS](Implementation%20and%20Architecture%20Decisions/OOP%20vs.%20ECS)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;[Physics Loop](Implementation%20and%20Architecture%20Decisions/Physics%20Engine)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;[Renderer](Implementation%20and%20Architecture%20Decisions/Renderer%20Rewrite%20vs%New)<br>
+</details>
 </details>
 <details>
 <summary>&emsp;<b>Implementation Details</b></summary>
