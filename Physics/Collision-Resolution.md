@@ -53,3 +53,5 @@ For terrain collisions, impulse and displacement are evidently only applied to t
 ![res](uploads/86cf99849169c317ae2494084ee0638f/res.png)
 
 Figure: On the left, the polygons have been displaced to their first point of collision. $\vec{v}_{rel}^{\,-}$ is opposed to $\vec{n}$. The right side shows how the collision is resolved by applying impulses $\pm j\vec{n}$, so that $\vec{v}_{rel}^{\,+}$ is no longer opposed to $\vec{n}$.
+
+## $\rightarrow$ See how these methods are applied to game entities [here](Physics/Entities).
