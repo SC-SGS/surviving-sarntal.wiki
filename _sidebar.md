@@ -1,7 +1,7 @@
 [Back to home page](Home)
 
 <details>
-<summary>### User Guide</summary>
+<summary><strong>User Guide</strong></summary>
 
 <details>
 <summary>&emsp;**Getting started**</summary>
