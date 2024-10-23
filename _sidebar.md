@@ -4,13 +4,13 @@
 <summary><strong>User Guide</strong></summary>
 
 <details>
-<summary>&emsp;**Getting started**</summary>
+<summary>&emsp;<b>Getting started</b></summary>
 
-&emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
+&emsp;&emsp;&emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
 
-&emsp;[Controls](Controls)
+&emsp;&emsp;&emsp;[Controls](Controls)
 
-&emsp;[Elements of the game](Elements%20of%20the%20game)
+&emsp;&emsp;&emsp;[Elements of the game](Elements%20of%20the%20game)
 </details>
 </details>
 
