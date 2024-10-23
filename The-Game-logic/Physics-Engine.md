@@ -15,7 +15,7 @@ The first case also shows the need for interpolation between to physics steps in
 
 Implementation-wise, multiple options for where to place the physics loop were considered, most notably we discussed putting it on a concurrent thread or "in the main loop". We [decided](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Implementation%20and%20Architecture%20Decisions#architecture-decisions) on the latter option, placing it in between receiving the user input and rendering a frame. Using time accumulation, the physics are still independent from the frame rate despite only being called between two frames. The [update() method](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.cpp?ref_type=heads#L21) implements this idea.
 
-```
+```cpp
 void PhysicsEngine::update(std::queue<GameEvent> &events) {
     auto currentTime = static_cast<floatType>(GetTime()); // TODO should this be GetFrameTime()?
     const floatType frameTime = currentTime - this->timeLastUpdate;
