@@ -19,7 +19,7 @@
 <summary>&emsp;&emsp;<i>[Decision Records](Implementation%20and%20Architecture%20Decisions)</i></summary>
 &emsp;&emsp;&emsp;&emsp;[OOP vs. ECS](Implementation%20and%20Architecture%20Decisions/OOP%20vs.%20ECS)<br>
 &emsp;&emsp;&emsp;&emsp;[Physics Loop](Implementation%20and%20Architecture%20Decisions/Physics%20Engine)<br>
-&emsp;&emsp;&emsp;&emsp;[Renderer](Implementation%20and%20Architecture%20Decisions/Renderer%20Rewrite%20vs%20New)<br>
+&emsp;&emsp;&emsp;&emsp;[Renderer](Implementation-and-Architecture-Decisions/Renderer---Rewrite-vs-New)<br>
 </details>
 </details>
 <details>
