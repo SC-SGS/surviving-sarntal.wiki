@@ -1,6 +1,4 @@
----
-title: Physics Loop
----
+
 ## Purpose
 
 All changes to the state of the game world are performed by the [PhysicsEngine](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/blob/main/src/physics/PhysicsEngine.hpp?ref_type=heads), or more precisely, by the ["physicists"](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/tree/main/src/physics/physicists?ref_type=heads) it employs. These physicists each have their dedicated role in the physics pipeline which we will explain in the following. 
