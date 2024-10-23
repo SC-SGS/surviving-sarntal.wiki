@@ -67,6 +67,8 @@ In one [time step](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/survi
 
 ![updateTimeStep](uploads/294539a5b05ba5ed17d68ac570da0838/updateTimeStep.png)
 
+![loop](uploads/04c504017752085da6f580e0f02058f3/loop.png)
+
 ## Spawner
 
 * generates new chunks of the terrain
@@ -109,6 +111,3 @@ Note: The inputs are gathered once per frame, since the raylib library used for 
 * destructs items and rocks when they fall behind the world border, so that they are no longer visible
 * destructs mountain that is no longer visible
 
-## Theory
-
-To the [theoretical foundations of our physics simulation](https://gitlab-sim.informatik.uni-stuttgart.de/vezenkas/surviving-sarntal/-/wikis/Physics).
