@@ -33,6 +33,7 @@
 &emsp;&emsp;
 &emsp;&emsp;&emsp;[Implementation and Architecture Decisions](Implementation%20and%20Architecture%20Decisions)
 </details>
+<details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;[Spdlog](Libraries/Spdlog)<br>
 &emsp;&emsp;&emsp;[Raylib](TODO)<br>
