@@ -42,7 +42,6 @@
 &emsp;&emsp;&emsp;<i>[Haptics Service](Output/HapticsService)</i><br>
 &emsp;&emsp;&emsp;<i>[Renderer](Output/Visualisation-and-rendering)</i><br>
 </details>
-&emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;<i>[Spdlog](Libraries/Spdlog)</i><br>
@@ -53,5 +52,11 @@
 </details>
 &emsp;&emsp;<b>[Dev Ops](DevOps)</b><br>
 &emsp;&emsp;<b>[Game Configuration](Game%20configuration)<b><br>
+</details>
+
+<details>
+<summary><b>More about the project</b></summary>
+&emsp;&emsp;<b>[The Objective](Project%20details)</b><br>
+&emsp;&emsp;<b>[Reflection](Project%20details/Reflection)</b><br>
 </details>
 
