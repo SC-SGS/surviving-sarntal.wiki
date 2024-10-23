@@ -5,9 +5,9 @@
 
 <details>
 <summary>&emsp;<b>Getting started</b></summary>
-&emsp;&emsp;&emsp;[Installing and running the game](Installing%20and%20running%20the%20game)<br>
-&emsp;&emsp;&emsp;[Controls](Controls)<br>
-&emsp;&emsp;&emsp;[Elements of the game](Elements%20of%20the%20game)
+&emsp;&emsp;&emsp;<i>[Installing and running the game]</i>(Installing%20and%20running%20the%20game)<br>
+&emsp;&emsp;&emsp;<i>[Controls](Controls)</i><br>
+&emsp;&emsp;&emsp;<i>[Elements of the game](Elements%20of%20the%20game)</i>
 </details>
 </details>
 
@@ -23,11 +23,11 @@
 </details>
 </details>
 <details>
-<summary>&emsp;<i>[Terrain](Elements%20of%20the%20game/Terrain)</i></summary>
-&emsp;&emsp;&emsp;[Constraints](Elements%20of%20the%20game/Terrain/Constraints)<br>
-&emsp;&emsp;&emsp;[Generation](Elements%20of%20the%20game/Terrain/Generation)<br>
-&emsp;&emsp;&emsp;[Representation](Elements%20of%20the%20game/Terrain/Representation)<br>
-&emsp;&emsp;&emsp;[Structure](Elements%20of%20the%20game/Terrain/Structure)
+<summary>&emsp;<b>[Terrain](Elements%20of%20the%20game/Terrain)</b></summary>
+&emsp;&emsp;&emsp;<i>[Constraints](Elements%20of%20the%20game/Terrain/Constraints)</i><br>
+&emsp;&emsp;&emsp;<i>[Generation](Elements%20of%20the%20game/Terrain/Generation)</i><br>
+&emsp;&emsp;&emsp;<i>[Representation](Elements%20of%20the%20game/Terrain/Representation)</i><br>
+&emsp;&emsp;&emsp;<i>[Structure](Elements%20of%20the%20game/Terrain/Structure)</i>
 </details>
 <details>
 <summary>&emsp;<b>Implementation Details</b></summary>
