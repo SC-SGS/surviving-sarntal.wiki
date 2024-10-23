@@ -41,6 +41,6 @@
 &emsp;&emsp;&emsp;[Yaml-cpp](TODO)<br>
 &emsp;&emsp;&emsp;[Googletest](TODO)
 </details>
-&emsp;[<b>Dev Ops</b>](DevOps)<br>
+&emsp;&emsp;<b>[Dev Ops](DevOps)</b><br>
 </details>
 
