@@ -35,6 +35,7 @@
 &emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
 
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
+</details>
 <details>
 <summary>&emsp;<b>[Output](Output)</b></summary>
 &emsp;&emsp;&emsp;<i>[Audio Service](Output/AudioService)</i><br>
