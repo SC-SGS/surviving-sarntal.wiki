@@ -4,7 +4,7 @@ In contrast to the terrain generation, this part can only be parallelized with g
 Our physics engine can simulate a heap of up to 50 rocks (a heap is the worst case scenario as rocks are constantly colliding).
 With the right configuration of the physics engine, the simulation can be pushed to up to 100 rocks, however, some visual accuracy and smoothness is lost.
 The crucial parameters for the performance of the physics engine are $\delta t$ and the maximum number of physics steps added to the accumulator per frame.
-The latter presents a solution for the \glqq spiral of death\grqq{}.
+The latter presents a solution for the \`spiral of death\`.
 This phenomenon occurs when the physics engine takes more time to consume the time in the accumulator than the time currently in the accumulator.
 In that case, more time is added to the accumulator than in the previous step, effectively dropping the frame rate to zero after a while.
 By limiting the maximum number of physics steps that are added to the accumulator per frame ($spf$), this effect can be mitigated to a certain degree.
