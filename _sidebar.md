@@ -15,6 +15,7 @@
 <summary><strong>Developer Guide</strong></summary>
 <details>
 <summary>&emsp;<b>Implementation Details</b></summary>
+&emsp;&emsp;&emsp;[Architecture](Architecture)<br>
 &emsp;&emsp;&emsp;[The Game logic](The%20Game%20logic)<br>
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
