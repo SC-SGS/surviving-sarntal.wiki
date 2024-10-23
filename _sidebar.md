@@ -34,12 +34,12 @@
 <summary>&emsp;<b>[Physics](Physics)</b></summary>
 &emsp;&emsp;&emsp;<i>[Physics Loop](Physics/Physics-Loop)</i><br>
 &emsp;&emsp;&emsp;<i>[Spawning and Destruction](Physics/Spawning%20and%20Destruction)</i><br>
-&emsp;&emsp;&emsp;<i>[Dynamic Properties](Elements%20of%20the%20game/Terrain/Representation)</i><br>
-&emsp;&emsp;&emsp;<i>[Movement Equations](Elements%20of%20the%20game/Terrain/Structure)</i><br>
-&emsp;&emsp;&emsp;<i>[Collision Detection](Elements%20of%20the%20game/Terrain/Structure)</i><br>
-&emsp;&emsp;&emsp;<i>[Collision Resolution](Elements%20of%20the%20game/Terrain/Structure)</i><br>
-&emsp;&emsp;&emsp;<i>[Entities](Elements%20of%20the%20game/Terrain/Structure)</i><br>
-&emsp;&emsp;&emsp;<i>[Performance](Elements%20of%20the%20game/Terrain/Structure)</i>
+&emsp;&emsp;&emsp;<i>[Dynamic Properties](Physics/Dynamic-Properties)</i><br>
+&emsp;&emsp;&emsp;<i>[Movement Equations](Physics/Movement-Equations)</i><br>
+&emsp;&emsp;&emsp;<i>[Collision Detection](Physics/Collision-Detection)</i><br>
+&emsp;&emsp;&emsp;<i>[Collision Resolution](Physics/Collision-Resolution)</i><br>
+&emsp;&emsp;&emsp;<i>[Entities](Physics/Entities)</i><br>
+&emsp;&emsp;&emsp;<i>[Performance](Physics/Performance)</i>
 </details>
 <details>
 <summary>&emsp;<b>[Output](Output)</b></summary>
