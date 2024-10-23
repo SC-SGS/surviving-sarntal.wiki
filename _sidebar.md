@@ -37,6 +37,7 @@
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
+</details>
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;<i>[Spdlog](Libraries/Spdlog)</i><br>
