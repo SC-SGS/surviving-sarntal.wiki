@@ -35,3 +35,5 @@ $$
 $$
 Disregarding collisions, only the gravitational force is considered in our simulation.
 It is applied as a body force.
+
+## $\rightarrow$ Learn about Collision Detection [here](Physics/Collision-Detection).
