@@ -22,7 +22,28 @@ The other polygon is the _incident polygon_.
 
 ![sat](uploads/ec699d7d7017d2109e883d5ee7217e7a/sat.png)
 
+Figure: On the left, the separating axis is $s$. On the right, no separating axis exists, the algorithm returns the reference edge $e$, which has the smallest collision depth $\Delta$.
+
 # Optimizations
+
+We take measures to increase the performance of our collision detection routines.
+When a separating axis to another polygon is found, its index is stored in a map accessed by a polygon ID.
+When those two polygons are checked for collisions the next time, the detection algorithm starts with this edge as there is a high probability that it is a separating axis again and the algorithm can return early.
+This concept is called _warm starting_.
+
+Moreover, we use _swept axis-aligned bounding boxes_ (swept AABBs).
+The rather expensive SAT algorithm is not executed when the swept AABBs do not collide.
+In addition to increasing performance, the use of swept AABBs also increases accuracy.
+If a potential collision is signalled by the AABB check, the last simulation step is substepped if the rocks are \glqq fast\grqq{}, i.e. the following holds for the two velocities $\vec{v_1} = \vec{P_1}/m_1$ and $\vec{v_2} =  \vec{P_2}/m_2$:
+$$
+  \norm{\vec{v_1}} + \norm{\vec{v_2}} > \frac{\text{minPolySize}}{2\delta t} 
+$$
+We approximate continuous collision detection by using a small but constant $\delta t' < \delta t$ for substepping.
+In order to ensure efficient access, the swept AABB is calculated and stored during positioning.
+Furthermore, to allow local substepping via interpolation, the last position $\vec{x}^{t-1}$ and rotation angle $\theta^{t-1}$ are kept as attributes.
+
+![aabb](uploads/85e0e2fbd91edb76666a7e1f350d6c36/aabb.png)
+Figure: Swept AABBs increase accuracy. Potential collisions can be detected even if the objects are not currently colliding.
 
 # The Terrain
 By itself, the SAT only works for convex polygons.
