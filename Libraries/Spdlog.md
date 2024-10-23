@@ -1,6 +1,7 @@
 ---
 title: Spdlog
 ---
+
 ## Spdlog
 
 We use \`spdlog\` for logging because it is a fast, header-only C++ logging library. It is designed to be simple yet powerful, providing a wide range of features, including various log levels, formatting options, and multiple logging sinks.
