@@ -17,9 +17,9 @@
 <summary>&emsp;<b>[Architecture](Architecture)</b></summary>
 <details>
 <summary>&emsp;&emsp;<i>[Decision Records](Implementation%20and%20Architecture%20Decisions)</i></summary>
-&emsp;&emsp;&emsp;&emsp;&emsp;[OOP vs. ECS](Implementation%20and%20Architecture%20Decisions/OOP%20vs.%20ECS)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Physics Loop](Implementation%20and%20Architecture%20Decisions/Physics%20Engine)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;[Renderer](Implementation%20and%20Architecture%20Decisions/Renderer%20Rewrite%20vs%New)<br>
+&emsp;&emsp;&emsp;&emsp;[OOP vs. ECS](Implementation%20and%20Architecture%20Decisions/OOP%20vs.%20ECS)<br>
+&emsp;&emsp;&emsp;&emsp;[Physics Loop](Implementation%20and%20Architecture%20Decisions/Physics%20Engine)<br>
+&emsp;&emsp;&emsp;&emsp;[Renderer](Implementation%20and%20Architecture%20Decisions/Renderer%20Rewrite%20vs%20New)<br>
 </details>
 </details>
 <details>
@@ -34,7 +34,6 @@
 &emsp;&emsp;&emsp;[Physics simulation](Physics)<br>
 &emsp;&emsp;&emsp;[Output](Output)<br>
 &emsp;&emsp;&emsp;[Further technical aspects](Technical%20aspects)
-</details>
 <details>
 <summary>&emsp;<b>[Libraries](Libraries)</b></summary>
 &emsp;&emsp;&emsp;[Spdlog](Libraries/Spdlog)<br>
