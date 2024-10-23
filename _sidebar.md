@@ -3,8 +3,8 @@
 <details>
 <summary><strong>User Guide</strong></summary>
 
-&emsp;<details>
-<summary>**Getting started**</summary>
+<details>
+&emsp;<summary>**Getting started**</summary>
 
 &emsp;[Installing and running the game](Installing%20and%20running%20the%20game)
 
