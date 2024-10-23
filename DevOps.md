@@ -18,13 +18,29 @@ The pipeline consists of the following four steps:
 ## GitLab Runner
 
 Having considered BWCloud as our first option for a GitLab Runner, we soon realized that there were other alternatives, better matching our needs.
-Our current GitLab Runner is hosted on an IONOS VServer, offering 1GB of RAM and 10GB of cloud memory. It is 
+Our current GitLab Runner is hosted on an IONOS VServer, offering 1GB of RAM and 10GB of cloud memory. 
 
 ## Clang-format and Clang-tidy
 
 We have established some code guidelines that are statically checked with clang-format and clang-tidy.
+While clang-format is mostly based on the LLVM template, the clang-tidy file is custom.
+It contains numerous checks, most notable for casing:
 
-**TODO**
+```
+CheckOptions:
+  readability-identifier-naming.ClassCase: CamelCase
+  readability-identifier-naming.ClassMemberCase: camelBack
+  readability-identifier-naming.VariableCase: camelBack
+  readability-identifier-naming.FunctionCase: camelBack
+  readability-identifier-naming.MethodCase: camelBack
+  readability-identifier-naming.EnumCase: CamelCase
+  readability-identifier-naming.EnumConstantCase: UPPER_CASE
+  readability-identifier-naming.ConstexprVariableCase: UPPER_CASE
+  readability-identifier-length.MinimumVariableNameLength: 3
+  readability-identifier-length.MaximumVariableNameLength: 35
+  readability-function-size.LineThreshold: 30
+  readability-function-size.NestingThreshold: 4
+```
 
 ## Commit Hooks
 
