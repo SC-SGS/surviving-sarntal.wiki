@@ -7,11 +7,11 @@
 <details>
 <summary>Test</summary>
 
-[Installing and running the game](Installing%20and%20running%20the%20game)
+    [Installing and running the game](Installing%20and%20running%20the%20game)
 
-[Controls](Controls)
+    [Controls](Controls)
 
-[Elements of the game](Elements%20of%20the%20game)
+    [Elements of the game](Elements%20of%20the%20game)
 </details>
 
 ### Developer Guide
