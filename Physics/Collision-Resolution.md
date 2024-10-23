@@ -1,7 +1,7 @@
 When a collision between two polygons is detected, the colliding objects are displaced to restore the validity of the current world state.
 Additionally, appropriate reactive impulses are applied.
 
-#Displacement
+# Displacement
 
 In addition to transferring the world back to a valid state, displacement serves the purpose of approximating the first point of contact between two objects.
 Only there, impulses can be applied accurately.
@@ -16,7 +16,7 @@ A small $\epsilon$ is introduced here and in the following equations to ensure s
 
 If the collision was found by substepping, we first set the polygons to their positions at the time of the collision substep and then apply displacement from there. 
 
-#Impulse Application
+# Impulse Application
 
 Not every contact is necessarily a collision.
 Only when rocks are moving towards one another at a contact point, we consider it a collision requiring the application of impulses.
