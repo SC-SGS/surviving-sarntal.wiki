@@ -17,17 +17,22 @@ Implementation-wise, multiple options for where to place the physics loop were c
 
 ```cpp
 void PhysicsEngine::update(std::queue<GameEvent> &events) {
-    auto currentTime = static_cast<floatType>(GetTime()); // TODO should this be GetFrameTime()?
+    const auto currentTime = static_cast<floatType>(GetTime());
     const floatType frameTime = currentTime - this->timeLastUpdate;
     this->timeLastUpdate = currentTime;
-    // TODO fine adjustment of max frame time to avoid spiral of death in case of lag
-    this->accumulator += frameTime > 100 * this->deltaT ? 100 * this->deltaT : frameTime;
+
+    const auto maxSpfTime =
+        static_cast<floatType>(this->physicsConstants.maxNumberOfPhysicsStepsPerFrame) * this->deltaT;
+
+    this->accumulator += std::min(frameTime, maxSpfTime);
+
     this->eventProcessor.addEvents(events);
+
     while (this->accumulator >= this->deltaT) {
         this->updateTimeStep();
         this->accumulator -= this->deltaT;
-        // std::cout << "A Physics step occurred" << std::endl;
     }
+
     const floatType alpha = this->accumulator / this->deltaT;
     this->interpolator.interpolate(alpha);
     this->eventProcessor.clearRepeatedEvents();
