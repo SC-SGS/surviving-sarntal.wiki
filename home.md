@@ -16,7 +16,7 @@ This wiki serves as documentation during the further development of the game and
 ## User Guide
 
 The user guide aims to give potential players of the game an overview of how to start, control and play the game.
-Most notably, it contains a page on [how to start the game](Installing%20and%20running%20the%20game)
+Most notably, it contains a page on [how to start the game](Installing%20and%20running%20the%20game).
 How to control the game is explained [here](Controls).
 
 ## Developer Guide
