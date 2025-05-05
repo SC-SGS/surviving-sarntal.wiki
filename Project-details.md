@@ -99,4 +99,4 @@ What do we have to do to achieve our vision?
 
 After finishing the project, we reflected on how much the game developed and changed in the course of the bachelor's research project.
 
-A detailed conclusion can be found here: [Conclusion and Reflection](Project-details/Reflection).
+A detailed conclusion can be found here: [Conclusion and Reflection](Reflection).
