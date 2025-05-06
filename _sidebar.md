@@ -3,7 +3,7 @@
 ---
 
 <details>
-<summary><strong>📘 User Guide</strong></summary>
+<summary><strong>User Guide</strong></summary>
 
 - [Installing and Running the Game](Installing-and-running-the-game)
 - [Controls](Controls)
@@ -12,21 +12,26 @@
 </details>
 
 <details>
-<summary><strong>🧑‍💻 Developer Guide</strong></summary>
+<summary><strong>Developer Guide</strong></summary>
 
+### Design
 - [Architecture](Architecture)
 - [OOP vs ECS](OOP-vs-ECS)
 - [Physics Engine](Physics-Engine)
 - [Renderer (Rewrite vs New)](Renderer---Rewrite-vs-New)
 - [Game Loop](Game-Loop)
+- [DevOps](DevOps)
+- [Game Configuration](Game-configuration)
 
 #### Terrain
+- [Terrain](Terrain)
 - [Constraints](Terrain-Constraints)
 - [Generation](Terrain-Generation)
 - [Representation](Terrain-Representation)
 - [Structure](Terrain-Structure)
 
 #### Physics
+- [Physics overview](Physics)
 - [Physics Loop](Physics-Loop)
 - [Spawning and Destruction](Spawning-and-Destruction)
 - [Dynamic Properties](Dynamic-Properties)
@@ -36,11 +41,10 @@
 - [Entities](Entities)
 - [Performance](Performance)
 
-#### Output
+#### Input and Output
 - [Audio Service](AudioService)
 - [Haptics Service](HapticsService)
 - [Visualisation and Rendering](Visualisation-and-rendering)
-
 - [Input Handler](InputHandler)
 
 #### Libraries
@@ -50,13 +54,11 @@
 - [Yaml-cpp](Yaml-cpp) <!-- TODO: Create page or fix link -->
 - [Googletest](Googletest) <!-- TODO: Create page or fix link -->
 
-- [DevOps](DevOps)
-- [Game Configuration](Game-configuration)
 
 </details>
 
 <details>
-<summary><strong>📂 More About the Project</strong></summary>
+<summary><strong>More About the Project</strong></summary>
 
 - [The Objective](Project-details)
 - [Reflection](Reflection)
