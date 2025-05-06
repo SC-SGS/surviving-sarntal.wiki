@@ -20,8 +20,6 @@
 - [Physics Engine](Physics-Engine)
 - [Renderer (Rewrite vs New)](Renderer---Rewrite-vs-New)
 - [Game Loop](Game-Loop)
-- [DevOps](DevOps)
-- [Game Configuration](Game-configuration)
 
 #### Terrain
 - [Terrain](Terrain)
@@ -47,12 +45,14 @@
 - [Visualisation and Rendering](Visualisation-and-rendering)
 - [Input Handler](InputHandler)
 
-#### Libraries
+#### Further Development
+- [DevOps](DevOps)
+- [Game Configuration](Game-configuration)
 - [Spdlog](Spdlog)
-- [Raylib](Raylib) <!-- TODO: Create page or fix link -->
-- [Poly2Tri](Poly2Tri) <!-- TODO: Create page or fix link -->
-- [Yaml-cpp](Yaml-cpp) <!-- TODO: Create page or fix link -->
-- [Googletest](Googletest) <!-- TODO: Create page or fix link -->
+<!-- TODO: Create page or fix link Raylib -->
+<!-- TODO: Create page or fix link Poy2Tri-->
+<!-- TODO: Create page or fix link Yaml-cpp-->
+<!-- TODO: Create page or fix link Googletest-->
 
 
 </details>
